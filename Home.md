@@ -3,4 +3,36 @@
 ***
 
 > ### HOW TO ADD A NEW RECIPE
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 > ### USING THE CONFIGURATION
