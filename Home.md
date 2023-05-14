@@ -1,38 +1,105 @@
-#  WELCOME TO THE CUSTOMRECIPES WIKI PAGE
+
+ # HOW TO ADD A NEW RECIPE
+NOTE: Asterisks mean that this section is optional. ***
+
+> ### 1. Create a new recipe header:
+
+`Items:
+  ExampleRecipe:`
+
+> ### 2. Decide whether you want it enabled or not:
+
+
+`    Enabled: true`
+
+> ### 3. Define the material of the recipe result:
+
+`    Item: 'DIAMOND_PICKAXE'`
+
+> ### 4. Decide whether or not you want your recipe to ignore metadata (i.e lore, enchantments, displayname, etc). This can be useful if your result goal is a vanilla item: ***
+
+`    Ignore-Data: false`
+
+> ### 5. CustomRecipes tags its recipes with a special tag so that we know it was not renamed in an anvil, so you need to decide if you want this recipe to be tagged: ***
+
+`    Custom-Tagged: true`
+
+> ### 6. Specify whether or not your item has any item-damage. By item-damage, we are referring to special item IDs. This was proactively used in older versions and may not be needed any longer: ***
+
+`    Item-Damage: 'none'`
+
+> ### 7. How many should there be of this recipe when you have all of the required ingredients?
+
+`    Amount: 1`
+
+> ### 8. Specify the item durability (whether or not the item should have pre-existing damage when crafted) - 100 is no-damage: ***
+
+`    Durability: '100'`
+
+> ### 9. Define whether or not the recipe should be shaped or shapeless (any order in the crafting table/ set order in the table):
+
+`    Shapeless: false`
+
+> ### 10. Define the custom 'key' for your recipe. This is used A. to tag your item if #5 is set to true and B. for back-end stuff on newer versions:
+
+`    Identifier: 'CURSED_PICKAXE'`
+
+> ### 11. Define whether or not you want there to be required permission to craft your recipe: ***
+
+`    Permission: 'crecipe.recipe.cursedpick'`
+
+> ### 12. Give your recipe a displayname: ***
+
+`    Name: '&4&lCursed Pick'`
+
+> ### 13. Give your recipe a lore: *** Use brackets to remove --> Lore: []
+
+`    Lore:`
+
+`     - '&c&lThe Cursed Pickaxe'`
+
+> ### 14. Give your recipe potion effects (for attacking): *** Use brackets to remove --> Effects: []
+
+`    Effects:`
+
+`     - 'POISON:20:2'`
+
+> ### 15. Do you want any applied enchants to be visible on your recipe?
+
+`    Hide-Enchants: true`
+
+> ### 16. Do you want any enchants on your recipe? *** Use brackets to remove --> Enchantments: []
+
+`    Enchantments:`
+
+`     - 'DURABILITY:300'`
+
+> ### 17. Here you will define the shape of your recipe, using a different letter for each ingredient you intend to use:
+
+`    ItemCrafting:`
+
+`     - 'EEE' --> First row in the crafting table`
+
+`     - 'XIX' --> Second row in the crafting table`
+
+`     - 'XIX' --> Third row in the crafting table`
+
+> ### 18. Refer back to #17 to create pairs for the letters you have used:
+
+The displayname argument is optional, and it does support color codes.
 
 ***
+FORMAT:
 
-> ### HOW TO ADD A NEW RECIPE
+LETTER:ITEMENUM:INGREDIENT AMOUNT:REQUIRED DISPLAYNAME
+***
 
+`    Ingredients:`
 
+`     - 'E:EMERALD:1:Emerald Essence' # E Stands for emerald.`
 
-
-
-
-
-
-
-
+`     - 'I:IRON_INGOT:1:Iron Essence' # I Stands for iron ingot.`
 
 
 
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-> ### USING THE CONFIGURATION
