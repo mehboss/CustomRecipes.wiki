@@ -105,11 +105,9 @@ Refer back to #17 to create pairs for the letters you have used:
 
 The displayname argument is optional, and it does support color codes.
 
-***
 FORMAT:
 
-LETTER:ITEMENUM:INGREDIENT AMOUNT:REQUIRED DISPLAYNAME
-***
+- LETTER:ITEMENUM:INGREDIENT AMOUNT:REQUIRED DISPLAYNAME
 
 `    Ingredients:`
 
@@ -117,6 +115,20 @@ LETTER:ITEMENUM:INGREDIENT AMOUNT:REQUIRED DISPLAYNAME
 
 `     - 'I:IRON_INGOT:1:Iron Essence' # I Stands for iron ingot.`
 
+> ### 19. Attributes
+Apply attributes to your recipe: *** Use brackets to remove --> Attribute: []
+
+https://hub.spigotmc.org/javadocs/spigot/org/bukkit/attribute/Attribute.html 
+
+
+`    Attribute:`
+
+`     - ATTRIBUTE:AMOUNT:SLOT`
+
+> ### 20. Custom Model Data
+Define custom model data to your recipe. Only for versions 1.14+ ***
+
+`    Custom-Model-Data: none`
 
 
 
