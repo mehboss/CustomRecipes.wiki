@@ -103,7 +103,7 @@ Here you will define the shape of your recipe, using a different letter for each
 > ### 18. Ingredients
 Refer back to #17 to create pairs for the letters you have used:
 
-The displayname argument is optional, and it does support color codes.
+The displayname and identifier argument is optional, and it does support color codes.
 
 `    Ingredients:`
 
