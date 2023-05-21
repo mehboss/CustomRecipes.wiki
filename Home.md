@@ -90,14 +90,15 @@ Do you want any enchants on your recipe? *** Use brackets to remove --> Enchantm
 
 > ### 17. Crafting Map
 Here you will define the shape of your recipe, using a different letter for each ingredient you intend to use:
+Ingredients paired are found below. X refers to air.
 
 `    ItemCrafting:`
 
-`     - 'EEE' --> First row in the crafting table`
+`     - 'DDD' --> First row in the crafting table`
 
-`     - 'XIX' --> Second row in the crafting table`
+`     - 'XPX' --> Second row in the crafting table`
 
-`     - 'XIX' --> Third row in the crafting table`
+`     - 'XPX' --> Third row in the crafting table`
 
 > ### 18. Ingredients
 Refer back to #17 to create pairs for the letters you have used:
