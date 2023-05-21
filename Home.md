@@ -105,15 +105,27 @@ Refer back to #17 to create pairs for the letters you have used:
 
 The displayname argument is optional, and it does support color codes.
 
-FORMAT:
-
-- LETTER:ITEMENUM:INGREDIENT AMOUNT:REQUIRED DISPLAYNAME
-
 `    Ingredients:`
 
-`     - 'E:EMERALD:1:Emerald Essence' # E Stands for emerald.`
+`      D:`
 
-`     - 'I:IRON_INGOT:1:Iron Essence' # I Stands for iron ingot.`
+`        Material: DIAMOND`
+
+`        Identifier: none`
+
+`        Amount: 1`
+
+`        Name: 'Diamond Shrine'`
+
+`      P:`
+
+`        Material: OAK_PLANKS`
+
+`        Identifier: none`
+
+`        Amount: 1`
+
+`        Name: 'Wooden Board'`
 
 > ### 19. Attributes
 Apply attributes to your recipe: *** Use brackets to remove --> Attribute: []
