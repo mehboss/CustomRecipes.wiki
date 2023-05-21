@@ -5,8 +5,7 @@ NOTE: Asterisks mean that this section is optional. ***
 > ### 1. Recipe Header
  Create a new recipe header
 
-`Items:
-  ExampleRecipe:`
+`ExampleRecipe:`
 
 > ### 2. Enabled
 Decide whether you want it enabled or not
