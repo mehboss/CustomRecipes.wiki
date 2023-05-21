@@ -47,9 +47,25 @@
 
 `    Ingredients:`
 
-`     - 'E:EMERALD:1:Emerald Essence'`
+`      D:`
 
-`     - 'I:IRON_INGOT:1:Iron Essence'`
+`        Material: DIAMOND`
+
+`        Identifier: none`
+
+`        Amount: 1`
+
+`        Name: 'Diamond Shrine'`
+
+`      P:`
+
+`        Material: OAK_PLANKS`
+
+`        Identifier: none`
+
+`        Amount: 1`
+
+`        Name: 'Wooden Board'`
 
 `    Attribute:`
 
