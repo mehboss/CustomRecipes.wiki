@@ -142,7 +142,7 @@ Define custom model data to your recipe. Only for versions 1.14+ ***
 
 `    Custom-Model-Data: none`
 
-###FINISHED LOOK:
+> ### FINISHED LOOK:
 `  CursedPick:`
 
 `    Enabled: true`
