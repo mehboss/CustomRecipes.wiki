@@ -37,58 +37,63 @@ How many should there be of this recipe when you have all of the required ingred
 
 `    Amount: 1`
 
-> ### 8. Durability
+> ### 8. Placeable
+Specify whether or not this recipe should be able to be placed down - if it is a block. ***
+
+`    Placeable: false`
+
+> ### 9. Durability
 Specify the item durability (whether or not the item should have pre-existing damage when crafted) - 100 is no-damage: ***
 
 `    Durability: '100'`
 
-> ### 9. Shapeless
+> ### 10. Shapeless
 Define whether or not the recipe should be shaped or shapeless (any order in the crafting table/ set order in the table):
 
 `    Shapeless: false`
 
-> ### 10. Identifier
+> ### 11. Identifier
 Define the custom 'key' for your recipe. This is used A. to tag your item if #5 is set to true and B. for back-end stuff on newer versions:
 
 `    Identifier: 'CURSED_PICKAXE'`
 
-> ### 11. Permission
+> ### 12. Permission
 Define whether or not you want there to be required permission to craft your recipe: ***
 
 `    Permission: 'crecipe.recipe.cursedpick'`
 
-> ### 12. Displayname
+> ### 13. Displayname
 Give your recipe a displayname: ***
 
 `    Name: '&4&lCursed Pick'`
 
-> ### 13. Lore
+> ### 14. Lore
 Give your recipe a lore: *** Use brackets to remove --> Lore: []
 
 `    Lore:`
 
 `     - '&c&lThe Cursed Pickaxe'`
 
-> ### 14. Effects
+> ### 15. Effects
 Give your recipe potion effects (for attacking): *** Use brackets to remove --> Effects: []
 
 `    Effects:`
 
 `     - 'POISON:20:2'`
 
-> ### 15. Hide Enchants
+> ### 16. Hide Enchants
 Do you want any applied enchants to be visible on your recipe?
 
 `    Hide-Enchants: true`
 
-> ### 16. Enchantments
+> ### 17. Enchantments
 Do you want any enchants on your recipe? *** Use brackets to remove --> Enchantments: []
 
 `    Enchantments:`
 
 `     - 'DURABILITY:300'`
 
-> ### 17. Crafting Map
+> ### 18. Crafting Map
 Here you will define the shape of your recipe, using a different letter for each ingredient you intend to use:
 Ingredients paired are found below. X refers to air.
 
@@ -100,7 +105,7 @@ Ingredients paired are found below. X refers to air.
 
 `     - 'XPX' --> Third row in the crafting table`
 
-> ### 18. Ingredients
+> ### 19. Ingredients
 Refer back to #17 to create pairs for the letters you have used:
 
 The displayname and identifier argument is optional, and it does support color codes.
@@ -127,7 +132,7 @@ The displayname and identifier argument is optional, and it does support color c
 
 `        Name: 'Wooden Board'`
 
-> ### 19. Attributes
+> ### 20. Attributes
 Apply attributes to your recipe: *** Use brackets to remove --> Attribute: []
 
 https://hub.spigotmc.org/javadocs/spigot/org/bukkit/attribute/Attribute.html 
@@ -137,7 +142,7 @@ https://hub.spigotmc.org/javadocs/spigot/org/bukkit/attribute/Attribute.html
 
 `     - ATTRIBUTE:AMOUNT:SLOT`
 
-> ### 20. Custom Model Data
+> ### 21. Custom Model Data
 Define custom model data to your recipe. Only for versions 1.14+ ***
 
 `    Custom-Model-Data: none`
