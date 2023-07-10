@@ -162,6 +162,8 @@ Define custom model data to your recipe. Only for versions 1.14+ ***
 
 `    Amount: 1`
 
+`    Placeable: false`
+
 `    Durability: 100`
 
 `    Shapeless: false`
