@@ -1,1 +1,0 @@
-_written by Valorless_
