@@ -57,7 +57,7 @@ Boolean value. `true` / `false`
 
 ### Shapeless
 Whether the recipe should be Shaped or Shapeless.<br>
-Shaped: The recipe must be put exactly the way described in [**ItemCrafting**](/#itemcrafting).<br>
+Shaped: The recipe must be put exactly the way described in [**ItemCrafting**](https://github.com/mehboss/CustomRecipes/wiki/Custom-Recipe#itemcrafting).<br>
 Shapeless: Items can be anywhere inside the crafting table, regardless of shape in [**ItemCrafting**](https://github.com/mehboss/CustomRecipes/wiki/Custom-Recipe#itemcrafting).<br>
 Boolean value. `true` / `false`
 
