@@ -46,6 +46,7 @@ CursedSword:
 ```
 
 ## Config Values
+*Config values marked with \* are optional.*
 
 ### Recipe Header
 `RecipeName:`<br>
@@ -66,7 +67,7 @@ The material of the crafted item.<br>
 You can find all accepted materials here: https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Material.html<br>
 String value. `'SampleText'` 
 
-### Item-Damage (Optional)
+### Item-Damage*
 The amount of durability missing by default from the item.<br>
 *This is mainly used in older versions of the game.*<br>
 Integer value. `123` <br>(or `'none'` for no damage.)
@@ -75,22 +76,22 @@ Integer value. `123` <br>(or `'none'` for no damage.)
 The amount of items crafted.<br>
 Integer value. `123`
 
-### Placeable (Optional)
+### Placeable*
 If the crafted item can be placed or not.<br>
 *This is used for custom items using blocks as their material.*<br>
 Boolean value. `true` / `false`
 
-### Ignore-Data (Optional)
+### Ignore-Data*
 Whether the recipe should ignore items  which has enchants or other meta data.<br>
 *(If set to false, items with enchants cannot be used as ingredients.)*<br>
 Boolean value. `true` / `false`
 
-### Ignore-Model-Data (Optional)
+### Ignore-Model-Data*
 Whether the recipe should ignore items which has CustomModelData.<br>
 *(If set to false, items with CustomModelData cannot be used as ingredients.)*<br>
 Boolean value. `true` / `false`
 
-### Custom-Tagged (Optional)
+### Custom-Tagged*
 Should be item be "tagged" with the [**Identifier**](https://github.com/mehboss/CustomRecipes/wiki/Custom-Recipe#identifier) defined?<br>
 Boolean value. `true` / `false`
 
@@ -99,7 +100,7 @@ Unique identification of the custom item.<br>
 Can be used in places such as other recipes.<br>
 String value. `'SampleText'` 
 
-### Permission (Optional)
+### Permission*
 If defined, this permission is required in order to craft this recipe.<br>
 String value. `'SampleText'` 
 
@@ -107,7 +108,7 @@ String value. `'SampleText'`
 Name of the item crafted.<br>
 String value. `'SampleText'` 
 
-### Lore (Optional)
+### Lore*
 Lore on the item crafted.<br>
 String List value.
 ```yaml
@@ -116,7 +117,7 @@ String List value.
 ```
 Use `Lore: []` to not give the item any lore.
 
-### Effects (Optional)
+### Effects*
 The defined effects are given to the entity hit with the item.<br>
 String List value.
 ```yaml
@@ -126,12 +127,12 @@ String List value.
 Use `Effects: []` to not give the item any effects.<br>
 You can find all accepted effects here: https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/potion/PotionEffectType.html
 
-### Hide-Enchants (Optional)
+### Hide-Enchants*
 Whether enchants are visible on the items or not.<br>
 This will not hide the glow of being enchanted.<br>
 Boolean value. `true` / `false`
 
-### Enchantments (Optional)
+### Enchantments*
 Enchants the crafted item will have.<br>
 String List value.
 ```yaml
@@ -169,7 +170,7 @@ P: #Ingredient Identification
  Name: 'Wooden Board' #Ingredient must have this custom name. (Can be left empty to ignore)
 ```
 
-### Item-Flags (Optional)
+### Item-Flags*
 Item flags the item will have.<br>
 String List value.
 ```yaml
@@ -179,7 +180,7 @@ String List value.
 Use `Item-Flags: []` to not give the item any flags.<br>
 You can find all accepted flags here: https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/inventory/ItemFlag.html
 
-### Attribute (Optional)
+### Attribute*
 Attributes the item will have.<br>
 String List value.
 ```yaml
@@ -189,6 +190,6 @@ String List value.
 Use `Attribute: []` to not give the item any attributes.<br>
 You can find all accepted flags here: https://hub.spigotmc.org/javadocs/spigot/org/bukkit/attribute/Attribute.html
 
-### Custom-Model-Data (Optional)
+### Custom-Model-Data*
 Defined CustomModelData value of the crafted item.<br>
 Integer value. `1234567`
