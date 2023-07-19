@@ -54,7 +54,7 @@ Boolean value. `true` / `false`
 
 ### Shapeless
 Whether the recipe should be Shaped or Shapeless.<br>
-Shaped: The recipe must be put exactly the way described in [**ItemCrafting**](/CustomRecipe_Wiki_Recipes.md#itemcrafting).<br>
+Shaped: The recipe must be put exactly the way described in [**ItemCrafting**](https://github.com/mehboss/CustomRecipes/wiki#itemcrafting).<br>
 Shapeless: Items can be anywhere inside the crafting table, regardless of shape in [**ItemCrafting**](/CustomRecipe_Wiki_Recipes.md#itemcrafting).<br>
 Boolean value. `true` / `false`
 
@@ -88,7 +88,7 @@ Whether the recipe should ignore items which has CustomModelData.<br>
 Boolean value. `true` / `false`
 
 ### Custom-Tagged (Optional)
-Should be item be "tagged" with the [**Identifier**](/CustomRecipe_Wiki_Recipes.md#identifier) defined?<br>
+Should be item be "tagged" with the [**Identifier**](https://github.com/mehboss/CustomRecipes/wiki#identifier) defined?<br>
 Boolean value. `true` / `false`
 
 ### Identifier
@@ -140,8 +140,8 @@ You can find all accepted enchants here: https://hub.spigotmc.org/javadocs/bukki
 
 ### ItemCrafting
 Shape of the recipe in any crafting table.<br>
-If the recipe is marked [**Shapeless**](/CustomRecipe_Wiki_Recipes.md#shapeless) the position of each ingredient is ignored.<br>
-Entries into this are the letters defined in [**Ingredients**](/CustomRecipe_Wiki_Recipes.md#ingredients).<br>
+If the recipe is marked [**Shapeless**](https://github.com/mehboss/CustomRecipes/wiki#shapeless) the position of each ingredient is ignored.<br>
+Entries into this are the letters defined in [**Ingredients**](https://github.com/mehboss/CustomRecipes/wiki#ingredients).<br>
 String List value.
 ```yaml
 - 'DDD'
