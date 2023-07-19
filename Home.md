@@ -1,227 +1,191 @@
-
- # HOW TO ADD A NEW RECIPE
-NOTE: Asterisks mean that this section is optional. ***
-
-> ### 1. Recipe Header
- Create a new recipe header
-
-`ExampleRecipe:`
-
-> ### 2. Enabled
-Decide whether you want it enabled or not
-
-`    Enabled: true`
-
-> ### 3. Recipe Material
-Define the material of the recipe result
-
-`    Item: 'DIAMOND_PICKAXE'`
-
-> ### 4. Ignore Data
-Decide whether or not you want your recipe to ignore metadata (i.e lore, enchantments, displayname, etc). This can be useful if your result goal is a vanilla item: ***
-
-`    Ignore-Data: false`
-
-> ### 5. Custom Tagged
-CustomRecipes tags its recipes with a special tag so that we know it was not renamed in an anvil, so you need to decide if you want this recipe to be tagged: ***
-
-`    Custom-Tagged: true`
-
-> ### 6. Item Damage
-Specify whether or not your item has any item-damage. By item-damage, we are referring to special item IDs. This was proactively used in older versions and may not be needed any longer: ***
-
-`    Item-Damage: 'none'`
-
-> ### 7. Amount
-How many should there be of this recipe when you have all of the required ingredients?
-
-`    Amount: 1`
-
-> ### 8. Placeable
-Specify whether or not this recipe should be able to be placed down - if it is a block. ***
-
-`    Placeable: false`
-
-> ### 9. Durability
-Specify the item durability (whether or not the item should have pre-existing damage when crafted) - 100 is no-damage: ***
-
-`    Durability: '100'`
-
-> ### 10. Shapeless
-Define whether or not the recipe should be shaped or shapeless (any order in the crafting table/ set order in the table):
-
-`    Shapeless: false`
-
-> ### 11. Identifier
-Define the custom 'key' for your recipe. This is used A. to tag your item if #5 is set to true and B. for back-end stuff on newer versions:
-
-`    Identifier: 'CURSED_PICKAXE'`
-
-> ### 12. Permission
-Define whether or not you want there to be required permission to craft your recipe: ***
-
-`    Permission: 'crecipe.recipe.cursedpick'`
-
-> ### 13. Displayname
-Give your recipe a displayname: ***
-
-`    Name: '&4&lCursed Pick'`
-
-> ### 14. Lore
-Give your recipe a lore: *** Use brackets to remove --> Lore: []
-
-`    Lore:`
-
-`     - '&c&lThe Cursed Pickaxe'`
-
-> ### 15. Effects
-Give your recipe potion effects (for attacking): *** Use brackets to remove --> Effects: []
-
-`    Effects:`
-
-`     - 'POISON:20:2'`
-
-> ### 16. Hide Enchants
-Do you want any applied enchants to be visible on your recipe?
-
-`    Hide-Enchants: true`
-
-> ### 17. Enchantments
-Do you want any enchants on your recipe? *** Use brackets to remove --> Enchantments: []
-
-`    Enchantments:`
-
-`     - 'DURABILITY:300'`
-
-> ### 18. Crafting Map
-Here you will define the shape of your recipe, using a different letter for each ingredient you intend to use:
-Ingredients paired are found below. X refers to air.
-
-`    ItemCrafting:`
-
-`     - 'DDD' --> First row in the crafting table`
-
-`     - 'XPX' --> Second row in the crafting table`
-
-`     - 'XPX' --> Third row in the crafting table`
-
-> ### 19. Ingredients
-Refer back to #17 to create pairs for the letters you have used:
-
-The displayname and identifier argument is optional, and it does support color codes.
-
-`    Ingredients:`
-
-`      D:`
-
-`        Material: DIAMOND`
-
-`        Identifier: none`
-
-`        Amount: 1`
-
-`        Name: 'Diamond Shrine'`
-
-`      P:`
-
-`        Material: OAK_PLANKS`
-
-`        Identifier: none`
-
-`        Amount: 1`
-
-`        Name: 'Wooden Board'`
-
-> ### 20. Attributes
-Apply attributes to your recipe: *** Use brackets to remove --> Attribute: []
-
-https://hub.spigotmc.org/javadocs/spigot/org/bukkit/attribute/Attribute.html 
-
-
-`    Attribute:`
-
-`     - ATTRIBUTE:AMOUNT:SLOT`
-
-> ### 21. Custom Model Data
-Define custom model data to your recipe. Only for versions 1.14+ ***
-
-`    Custom-Model-Data: none`
-
-> ### FINISHED LOOK:
-`  CursedPick:`
-
-`    Enabled: true`
-
-`    Item: 'DIAMOND_PICKAXE'`
-
-`    Ignore-Data: false`
-
-`    Custom-Tagged: true`
-
-`    Item-Damage: 'none'`
-
-`    Amount: 1`
-
-`    Placeable: false`
-
-`    Durability: 100`
-
-`    Shapeless: false`
-
-`    Identifier: 'CURSED_PICKAXE'`
-
-`    Permission: 'crecipe.recipe.cursedpick'`
-
-`    Name: '&4&lCursed Pick'`
-
-`    Lore:`
-
-`     - '&c&lThe Cursed Pickaxe'`
-
-`    Effects:`
-
-`     - 'POISON:20:2'`
-
-`    Hide-Enchants: true`
-
-`    Enchantments:`
-
-`     - 'DURABILITY:300'`
-
-`    ItemCrafting:`
-
-`     - 'EEE'`
-
-`     - 'XIX'`
-
-`     - 'XIX'`
-
-`    Ingredients:`
-
-`      D:`
-
-`        Material: DIAMOND`
-
-`        Identifier: none`
-
-`        Amount: 1`
-
-`        Name: 'Diamond Shrine'`
-
-`      P:`
-
-`        Material: OAK_PLANKS`
-
-`        Identifier: none`
-
-`        Amount: 1`
-
-`        Name: 'Wooden Board'`
-
-`    Attribute:`
-
-`     - ATTRIBUTE:AMOUNT:SLOT`
-
-`    Custom-Model-Data: none`
-
-
+# Creating New Recipes
+
+## Structure
+```yaml
+CursedSword: 
+  Enabled: true
+  Shapeless: true
+  Item: 'DIAMOND_SWORD'
+  Item-Damage: 'none'
+  Amount: 1
+  Placeable: true
+  Ignore-Data: false
+  Ignore-Model-Data: false
+  Custom-Tagged: true
+  Identifier: 'CURSED_SWORD'
+  Permission: 'crecipe.recipe.cursedsword'
+  Name: '&eCursed Sword'
+  Lore:
+   - '&fThe Cursed Sword'
+  Effects:
+   - 'POISON:20:2'
+  Hide-Enchants: true
+  Enchantments:
+   - 'DURABILITY:300'
+  ItemCrafting:
+   - 'DDD'
+   - 'XPX'
+   - 'XPX'
+  Ingredients:
+    D:
+      Material: DIAMOND
+      Identifier: none
+      Amount: 1
+      Name: 'Diamond Shrine'
+    P:
+      Material: OAK_PLANKS
+      Identifier: none
+      Amount: 1
+      Name: 'Wooden Board'
+  Item-Flags: []
+  Attribute: []
+  Custom-Model-Data: none
+```
+
+## Config Values
+
+### Recipe Header
+`RecipeName:`<br>
+This should usually be the same as the name of the recipe file.
+
+### Enabled
+Whether or not this recipe is enabled.<br>
+Boolean value. `true` / `false`
+
+### Shapeless
+Whether the recipe should be Shaped or Shapeless.<br>
+Shaped: The recipe must be put exactly the way described in [**ItemCrafting**](/CustomRecipe_Wiki_Recipes.md#itemcrafting).<br>
+Shapeless: Items can be anywhere inside the crafting table, regardless of shape in [**ItemCrafting**](/CustomRecipe_Wiki_Recipes.md#itemcrafting).<br>
+Boolean value. `true` / `false`
+
+### Item
+The material of the crafted item.<br>
+You can find all accepted materials here: https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Material.html<br>
+String value. `'SampleText'` 
+
+### Item-Damage (Optional)
+The amount of durability missing by default from the item.<br>
+*This is mainly used in older versions of the game.*<br>
+Integer value. `123` <br>(or `'none'` for no damage.)
+
+### Amount
+The amount of items crafted.<br>
+Integer value. `123`
+
+### Placeable (Optional)
+If the crafted item can be placed or not.<br>
+*This is used for custom items using blocks as their material.*<br>
+Boolean value. `true` / `false`
+
+### Ignore-Data (Optional)
+Whether the recipe should ignore items  which has enchants or other meta data.<br>
+*(If set to false, items with enchants cannot be used as ingredients.)*<br>
+Boolean value. `true` / `false`
+
+### Ignore-Model-Data (Optional)
+Whether the recipe should ignore items which has CustomModelData.<br>
+*(If set to false, items with CustomModelData cannot be used as ingredients.)*<br>
+Boolean value. `true` / `false`
+
+### Custom-Tagged (Optional)
+Should be item be "tagged" with the [**Identifier**](/CustomRecipe_Wiki_Recipes.md#identifier) defined?<br>
+Boolean value. `true` / `false`
+
+### Identifier
+Unique identification of the custom item.<br>
+Can be used in places such as other recipes.<br>
+String value. `'SampleText'` 
+
+### Permission (Optional)
+If defined, this permission is required in order to craft this recipe.<br>
+String value. `'SampleText'` 
+
+### Name (Optional)
+Name of the item crafted.<br>
+String value. `'SampleText'` 
+
+### Lore (Optional)
+Lore on the item crafted.<br>
+String List value.
+```yaml
+- 'SampleText1'
+- 'SampleText2'
+```
+Use `Lore: []` to not give the item any lore.
+
+### Effects (Optional)
+The defined effects are given to the entity hit with the item.<br>
+String List value.
+```yaml
+- 'PotionID:Duration:Power'
+- 'POISON:20:2'
+```
+Use `Effects: []` to not give the item any effects.<br>
+You can find all accepted effects here: https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/potion/PotionEffectType.html
+
+### Hide-Enchants
+Whether enchants are visible on the items or not.<br>
+This will not hide the glow of being enchanted.<br>
+Boolean value. `true` / `false`
+
+### Enchantments (Optional)
+Enchants the crafted item will have.<br>
+String List value.
+```yaml
+- 'EnchantmentID:Level'
+- 'PROTECTION:300'
+```
+Use `Enchantments: []` to not give the item any enchants.<br>
+You can find all accepted enchants here: https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/enchantments/Enchantment.html
+
+### ItemCrafting
+Shape of the recipe in any crafting table.<br>
+If the recipe is marked [**Shapeless**](/CustomRecipe_Wiki_Recipes.md#shapeless) the position of each ingredient is ignored.<br>
+Entries into this are the letters defined in [**Ingredients**](/CustomRecipe_Wiki_Recipes.md#ingredients).<br>
+String List value.
+```yaml
+- 'DDD'
+- 'XPX'
+- 'XPX'
+```
+*NOTE: X is always used to define air/empty.*
+
+### Ingredients
+Ingredients used in the recipe.<br>
+Section values.
+```yaml
+D: #Ingredient Identification
+ Material: 'DIAMOND'
+ Identifier: #Ingredient must have this identifier. (Can be left empty to ignore)
+ Amount: 1
+ Name: 'Diamond Shrine' #Ingredient must have this custom name. (Can be left empty to ignore)
+P: #Ingredient Identification
+ Material: 'OAK_PLANKS'
+ Identifier: #Ingredient must have this identifier. (Can be left empty to ignore)
+ Amount: 1
+ Name: 'Wooden Board' #Ingredient must have this custom name. (Can be left empty to ignore)
+```
+
+### Item-Flags (Optional)
+Item flags the item will have.<br>
+String List value.
+```yaml
+- 'HIDE_ATTRIBUTES'
+- 'HIDE_ARMOR_TRIM'
+```
+Use `Item-Flags: []` to not give the item any flags.<br>
+You can find all accepted flags here: https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/inventory/ItemFlag.html
+
+### Attributes (Optional)
+Attributes the item will have.<br>
+String List value.
+```yaml
+- 'AttributeID:Level'
+- 'GENERIC_ARMOR:3'
+```
+Use `Attributes: []` to not give the item any attributes.<br>
+You can find all accepted flags here: https://hub.spigotmc.org/javadocs/spigot/org/bukkit/attribute/Attribute.html
+
+### Custom-Model-Data (Optional)
+Defined CustomModelData value of the crafted item.<br>
+Integer value. `1234567`
