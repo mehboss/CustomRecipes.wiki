@@ -1,4 +1,7 @@
 # Creating New Recipes
+All recipes are located in 'plugins/CustomRecipes/recipes'.<br>
+To create your own, simply copy any of the template ones, and change their values.<br>
+Down below you can find information regarding each config entry.
 
 ## Structure
 ```yaml
@@ -123,7 +126,7 @@ String List value.
 Use `Effects: []` to not give the item any effects.<br>
 You can find all accepted effects here: https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/potion/PotionEffectType.html
 
-### Hide-Enchants
+### Hide-Enchants (Optional)
 Whether enchants are visible on the items or not.<br>
 This will not hide the glow of being enchanted.<br>
 Boolean value. `true` / `false`
