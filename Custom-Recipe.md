@@ -179,14 +179,14 @@ String List value.
 Use `Item-Flags: []` to not give the item any flags.<br>
 You can find all accepted flags here: https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/inventory/ItemFlag.html
 
-### Attributes (Optional)
+### Attribute (Optional)
 Attributes the item will have.<br>
 String List value.
 ```yaml
 - 'AttributeID:Level'
 - 'GENERIC_ARMOR:3'
 ```
-Use `Attributes: []` to not give the item any attributes.<br>
+Use `Attribute: []` to not give the item any attributes.<br>
 You can find all accepted flags here: https://hub.spigotmc.org/javadocs/spigot/org/bukkit/attribute/Attribute.html
 
 ### Custom-Model-Data (Optional)
