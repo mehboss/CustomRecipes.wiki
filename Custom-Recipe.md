@@ -46,7 +46,8 @@ CursedSword:
 ```
 
 ## Config Values
-*Config values marked with \* are optional.*
+*Config values marked with \* are optional,*<br>
+*and are not required to be present in the file.*
 
 ### Recipe Header
 `RecipeName:`<br>
