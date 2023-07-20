@@ -66,6 +66,7 @@ Boolean value. `true` / `false`
 ### Item
 The material of the crafted item.<br>
 You can find all accepted materials here: https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Material.html<br>
+*(Material names may be different in older versions of Minecraft.)*<br>
 String value. `'SampleText'` 
 
 ### Item-Damage*
