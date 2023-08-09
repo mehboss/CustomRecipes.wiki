@@ -1,5 +1,4 @@
 # Refer to the blacklisted.yml
- --
 Both utilize material ENUMS
 
 ## Blacklisting A Recipe:
