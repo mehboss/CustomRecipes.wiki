@@ -23,6 +23,7 @@ Current placeholders:
 (recipeName is replaced with the name of your recipe (likely the file name))
 (slot is replaced with the slot (1-9) in the crafting table)
 
+```yaml
 Returns the material of the ingredient in the specified slot:
 - %customrecipes_recipeName_ingredient_slot%
 Returns the name of the ingredient in the specified slot:
@@ -31,6 +32,7 @@ Returns the required amount of the ingredient in the specified slot:
 - %customrecipes_recipeName_ingredient_amount_slot%
 Returns the identifier of the ingredient in the specified slot:
 - %customrecipes_recipeName_ingredient_identifier_slot%
+```
 
 ## NBT SUPPORT
 Ability to detect custom recipe item names, if it was renamed using an anvil, specific lores, specific material types, specific color codes, and if it has a specific custom identifier.
