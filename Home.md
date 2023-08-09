@@ -1,19 +1,19 @@
-FEATURES​
-NO LIMITS
+## FEATURES​
+# NO LIMITS
 Create any recipe to make any item you desire. Anything that is in-game can be done using CR!
 
-SEPARATE RECIPE FILES
+# SEPARATE RECIPE FILES
 All recipes are stored in their own file found in a 'recipes' folder. This makes for the best organization and makes it easier when working with tons of recipes.
 
-DISABLE CRAFTING RECIPES
+# DISABLE CRAFTING RECIPES
 Disable any vanilla recipe completely or override the recipe so you can change how it is traditionally crafted! Toggle a chat/action bar message to the player if the recipe has been disabled! Refer to the blacklisted.yml for help!
 
 Blacklisting a recipe listens for the result while crafting, triggering any response or messages to the player, while overriding a recipe completely removes the recipe key from the server which allows you to "change" how a vanilla recipe is crafted.
 
-RECIPE PERMISSIONS
+# RECIPE PERMISSIONS
 Require a user to have specified permission in order to see or craft the custom recipe. Option to send a customized chat/action bar message along with it.
 
-PLACEHOLDER SUPPORT
+# PLACEHOLDER SUPPORT
 Ability to use placeholders in the lore of your custom items via placeholderAPI. There are also custom plugin-sided placeholders found below. If you have any suggestions for more please let me know.
 
 Requires PlaceholderAPI to be installed on your server.
@@ -32,7 +32,7 @@ Returns the required amount of the ingredient in the specified slot:
 Returns the identifier of the ingredient in the specified slot:
 - %customrecipes_recipeName_ingredient_identifier_slot%
 
-NBT SUPPORT
+# NBT SUPPORT
 Ability to detect custom recipe item names, if it was renamed using an anvil, specific lores, specific material types, specific color codes, and if it has a specific custom identifier.
 
 For versions 1.14+ there is added support for CustomModelData used for texture packs and such. Set a specific custom model data to change the look of a vanilla item while using texture packs!
@@ -50,36 +50,36 @@ Code (Text):
 # Adds a given amount of a specified attribute to the custom item.
  
 
-ITEM FLAGS
+# ITEM FLAGS
 Ability to add item flags to your custom items. You can hide attributes and more by utilizing this feature. You can also choose whether or not this recipe can be placed down (Placeable: false). All of the item flags can be found [here](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/inventory/ItemFlag.html).
 
-INGREDIENT AMOUNTS
+# INGREDIENT AMOUNTS
 Ability to set and require ingredient amounts. I have implemented checks that detect whether or not the amounts of your ingredients match what is set in your recipe. Works for both shift and non-shift clicks.
 
-SHAPED OR SHAPELESS RECIPES
+# SHAPED OR SHAPELESS RECIPES
 Ability to create shapeless recipes (any order in the crafting table) OR shaped recipes (must have specific materials in specific slots of the crafting table)
 
-CRATE SUPPORT
+# CRATE SUPPORT
 Implement your custom recipes into crates! Utilize the give recipe command in your crates plugin to use these custom recipes as a reward for landing on it.
 
-EXTREMELY CONFIGURABLE
+# EXTREMELY CONFIGURABLE
 You have the ability to configure pretty much everything with the plugin. You can configure the messages, the permissions, the recipe name, lore, enchantments, effects, etc!
 
-TAB COMPLETION
+# TAB COMPLETION
 Integrated tab completion for every aspect of the plugin. This ensures ease of use while typing commands and giving recipes.
 
-RECIPE BOOKLET
+# RECIPE BOOKLET
 Added GUI that shows all active recipes that the player has permission to craft. Once a recipe is clicked on, it will then display how to craft the recipe. This makes it easier for players to remember how to craft your custom items.
 
-CONVENIENT
+# CONVENIENT
 Integrated reload command, give recipe command, and a fully integrated GUI that is in the works. This plugin supports paper spigot and regular spigot from versions ranging from 1.8.x to the latest version. In addition, this plugin should be completely bug-free and efficient.
 
-COMING SOON
+# COMING SOON
 Integrated GUI to add, edit, or remove custom recipes quick and smoothly.
 Easily edit nbt data on items in-game [/edititem (lore,name,enchants,etc)]
 Rankup plugin support to add custom item requirements
 
-PERMISSIONS
+# PERMISSIONS
 aliases: crecipes, customrecipe, customrecipes, customr, cr​
 crecipe.help
 /crecipe - Displays the help page
@@ -107,11 +107,11 @@ crecipe.admin
 
 You also are defining your own permissions in the config to craft a custom recipe!​
 
-HOW TO USE​
-Create a .yml file in the 'recipes' folder
-Configure recipes into the file using the template
-Arrange ingredients how you desire.
-Add custom display names or other metadata
-Type '/crecipe reload' or restart your server.
-Craft your newly created recipe!
+# HOW TO USE​
+1. Create a .yml file in the 'recipes' folder
+2. Configure recipes into the file using the template
+3. Arrange ingredients how you desire.
+4. Add custom display names or other metadata
+5. Type '/crecipe reload' or restart your server.
+6. Craft your newly created recipe!
 ( ! ) If you are wanting to use normal vanilla ingredients simply remove the custom name under each ingredient and remove custom meta data from your file ( ! )
