@@ -1,4 +1,4 @@
-## FEATURES​
+### FEATURES​
 # NO LIMITS
 Create any recipe to make any item you desire. Anything that is in-game can be done using CR!
 
