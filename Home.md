@@ -1,16 +1,16 @@
-### FEATURES​
-# NO LIMITS
+# FEATURES​
+## NO LIMITS
 Create any recipe to make any item you desire. Anything that is in-game can be done using CR!
 
-# SEPARATE RECIPE FILES
+## SEPARATE RECIPE FILES
 All recipes are stored in their own file found in a 'recipes' folder. This makes for the best organization and makes it easier when working with tons of recipes.
 
-# DISABLE CRAFTING RECIPES
+## DISABLE CRAFTING RECIPES
 Disable any vanilla recipe completely or override the recipe so you can change how it is traditionally crafted! Toggle a chat/action bar message to the player if the recipe has been disabled! Refer to the blacklisted.yml for help!
 
 Blacklisting a recipe listens for the result while crafting, triggering any response or messages to the player, while overriding a recipe completely removes the recipe key from the server which allows you to "change" how a vanilla recipe is crafted.
 
-# RECIPE PERMISSIONS
+## RECIPE PERMISSIONS
 Require a user to have specified permission in order to see or craft the custom recipe. Option to send a customized chat/action bar message along with it.
 
 # PLACEHOLDER SUPPORT
