@@ -83,6 +83,7 @@ Rankup plugin support to add custom item requirements
 
 ## PERMISSIONS
 aliases: crecipes, customrecipe, customrecipes, customr, cr​
+```yaml
 crecipe.help
 /crecipe - Displays the help page
 
@@ -106,6 +107,7 @@ crecipe.list
 
 crecipe.admin
 /edititem - Help with managing item tags and data in-game
+```
 
 You also are defining your own permissions in the config to craft a custom recipe!​
 
