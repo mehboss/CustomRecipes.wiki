@@ -18,4 +18,4 @@ CursedPick:
   Identifier: 'CURSED_PICKAXE' # Give your new recipe an identifier :).
 ```
 
-As you can see, inside of the CursedPickaxe.yml file, there is a section that matches the name -- "CursedPick:"
+As you can see, inside of the CursedPick.yml file, there is a section that matches the name -- "CursedPick:"
