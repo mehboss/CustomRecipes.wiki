@@ -1,0 +1,19 @@
+Could not find configuration section CursedPick in the recipe file: CursedPick.yml - (CaSeSeNsItIvE) - Skipping this recipe
+
+This error usually happens when the plugin can not find a section "CursedPick:" within the yml file. There must be a section that matches the file in order for the recipe to work.
+
+Example:
+CursedPick:
+  Enabled: true # Whether or not this recipe is enabled
+  Shapeless: false # Whether or not you want it to have specific order in crafting
+  Item: 'DIAMOND_PICKAXE' # Item ID
+  Item-Damage: 'none' # Used for when you need a specific type of item with a "19/00" or "13:4". leave to none if non exists.
+  Amount: 1 # When you craft this item, this is the amount you will get from it.
+  Placeable: true # If it is a block, you can choose to make it unplaceable.
+  Ignore-Data: false # Whether or not metadata should be considered as a requirement for crafting
+  Ignore-Model-Data: false # Whether or not you want model data to be considered even if ignore-data is set to true
+  Custom-Tagged: true # Whether or not you want this item to be tagged with a custom item tag.
+  Durability: '100' # 1-100. Remove section if not needed.
+  Identifier: 'CURSED_PICKAXE' # Give your new recipe an identifier :).
+
+As you can see, inside of the CursedPickaxe.yml file, there is a section that matches the name -- "CursedPick:"
