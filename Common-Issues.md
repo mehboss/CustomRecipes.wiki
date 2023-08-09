@@ -1,4 +1,4 @@
-## Could not find configuration section CursedPick in the recipe file: CursedPick.yml - (CaSeSeNsItIvE) - Skipping this recipe
+# Could not find configuration section CursedPick in the recipe file: CursedPick.yml - (CaSeSeNsItIvE) - Skipping this recipe
 
 This error usually happens when the plugin can not find a section "CursedPick:" within the yml file. There must be a section that matches the file in order for the recipe to work.
 
