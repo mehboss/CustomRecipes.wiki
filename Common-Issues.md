@@ -3,6 +3,8 @@ Could not find configuration section CursedPick in the recipe file: CursedPick.y
 This error usually happens when the plugin can not find a section "CursedPick:" within the yml file. There must be a section that matches the file in order for the recipe to work.
 
 Example:
+## Structure
+```yaml
 CursedPick:
   Enabled: true # Whether or not this recipe is enabled
   Shapeless: false # Whether or not you want it to have specific order in crafting
@@ -15,5 +17,6 @@ CursedPick:
   Custom-Tagged: true # Whether or not you want this item to be tagged with a custom item tag.
   Durability: '100' # 1-100. Remove section if not needed.
   Identifier: 'CURSED_PICKAXE' # Give your new recipe an identifier :).
+```
 
 As you can see, inside of the CursedPickaxe.yml file, there is a section that matches the name -- "CursedPick:"
