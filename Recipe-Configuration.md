@@ -43,6 +43,7 @@ CursedSword:
   Item-Flags: []
   Attribute: []
   Custom-Model-Data: none
+  Disabled-Worlds: []
 ```
 
 ## Config Values
@@ -195,3 +196,7 @@ You can find all accepted flags here: https://hub.spigotmc.org/javadocs/spigot/o
 ### Custom-Model-Data*
 Defined CustomModelData value of the crafted item.<br>
 Integer value. `1234567`
+
+### Disabled-Worlds*
+Worlds that this recipe can not be crafted in. Message configuration is found in the blacklisted.yml <br>
+String List value.
