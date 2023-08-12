@@ -5,6 +5,9 @@ Create any recipe to make any item you desire. Anything that is in-game can be d
 ## SEPARATE RECIPE FILES
 All recipes are stored in their own file found in a 'recipes' folder. This makes for the best organization and makes it easier when working with tons of recipes.
 
+## PER-WORLD RECIPES
+You have the ability to disable your recipes in specific worlds while leaving them enabled for others allowing for per-world recipes. You can configure the resulting action within the blacklisted.yml file under the "recipe-disabled-message:" section.
+
 ## DISABLE CRAFTING RECIPES
 Disable any vanilla recipe completely or override the recipe so you can change how it is traditionally crafted! Toggle a chat/action bar message to the player if the recipe has been disabled! Refer to the blacklisted.yml for help!
 
