@@ -19,3 +19,7 @@ CursedPick:
 ```
 
 As you can see, at the very top of the CursedPick.yml file, there is a section that matches the name of the YML file -- "CursedPick:"
+
+# I tried to craft my recipe, but it isn't working. Please help!!
+
+If you are encountering issues with your custom recipe, 9 times out of 10 console will let you know what happened. Whether it be a formatting issue, invalid enchantments, invalid material types, etc. If you still cannot figure out why it isn't working, please open up a new issue ticket for additional help.
