@@ -65,6 +65,6 @@ at org.bukkit.command.PluginCommand.execute(PluginCommand.java:45) ~[paper-api-1
 
 ```
 Caused by: java.lang.IllegalStateException: Duplicate recipe ignored with ID customrecipes:cursed_sword
-``
+```
 This error is generated when one or more of your recipes have the same identifier set. Every recipe must have their own unique identifier.
 
