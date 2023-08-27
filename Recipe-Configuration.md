@@ -52,7 +52,7 @@ CursedSword:
 
 ### Recipe Header
 `RecipeName:`<br>
-This should usually be the same as the name of the recipe file.
+This must be the same as the name of the recipe file, without `.yml`.
 
 ### Enabled
 Whether or not this recipe is enabled.<br>
