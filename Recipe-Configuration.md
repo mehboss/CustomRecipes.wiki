@@ -163,12 +163,12 @@ Section values.
 ```yaml
 D: #Ingredient Identification
  Material: 'DIAMOND'
- Identifier: #Ingredient must have this identifier. (Can be left empty to ignore)
+ Identifier: #Ingredient must have this identifier. If specified, this ingredient MUST have that identifier, which is helpful for making custom items craft more custom items. (Can be left empty to ignore)
  Amount: 1
  Name: 'Diamond Shrine' #Ingredient must have this custom name. (Can be left empty to ignore)
 P: #Ingredient Identification
  Material: 'OAK_PLANKS'
- Identifier: #Ingredient must have this identifier. (Can be left empty to ignore)
+ Identifier: #Ingredient must have this identifier. If specified, this ingredient MUST have that identifier, which is helpful for making custom items craft more custom items. (Can be left empty to ignore)
  Amount: 1
  Name: 'Wooden Board' #Ingredient must have this custom name. (Can be left empty to ignore)
 ```
