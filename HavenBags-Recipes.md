@@ -124,7 +124,7 @@ L: #Ingredient Identification
  Name: 'Rough Leather' #Ingredient must have this custom name. (Can be left empty to ignore)
 ```
 
-### Disabled-Worlds*
+### Disabled-Worlds
 Worlds that this recipe can not be crafted in. Message configuration is found in the blacklisted.yml <br>
 String List value.
 ```yml
