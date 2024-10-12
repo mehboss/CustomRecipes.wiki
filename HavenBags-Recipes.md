@@ -71,7 +71,7 @@ You can find all accepted materials here: https://hub.spigotmc.org/javadocs/spig
 *(Material names may be different in older versions of Minecraft.)*<br>
 String value. `'SampleText'` 
 
-### Texture
+### Bag-Texture
 The texture of the crafted bag.<br>
 You can find a plethera of heads to choose from on [Minecraft-Heads](https://minecraft-heads.com/custom-heads).<br>
 Choose your head, and copy the "Value" down in the section "For Developers".<br>
