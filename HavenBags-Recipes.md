@@ -6,7 +6,7 @@ All recipes are located in `../plugins/CustomRecipes/recipes`.<br>
 To create your own, simply copy any of the template ones, and change their values.<br>
 Down below you can find information regarding each config entry.
 
-These recipes are specifically for the plugin [HavenBags](https://www.spigotmc.org/resources/havenbags-shulker-like-player-bound-bags-1-17-1-21-1.110420/).<br>
+These recipes are specifically for the plugin [**HavenBags**](https://www.spigotmc.org/resources/havenbags-shulker-like-player-bound-bags-1-17-1-21-1.110420/).<br>
 *(Requires HavenBags v1.25.0 or newer in order to work)*
 
 ## Structure
