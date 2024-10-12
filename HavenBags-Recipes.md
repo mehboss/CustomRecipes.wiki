@@ -1,6 +1,3 @@
-# **DRAFT** - Work in progress
-***
-
 # Creating New HavenBags Recipes
 All recipes are located in `../plugins/CustomRecipes/recipes`.<br>
 To create your own, simply copy any of the template ones, and change their values.<br>
