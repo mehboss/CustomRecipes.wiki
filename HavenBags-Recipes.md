@@ -74,6 +74,7 @@ String value. `'SampleText'`
 The texture of the crafted bag.<br>
 You can find a plethera of heads to choose from on [Minecraft-Heads](https://minecraft-heads.com/custom-heads).<br>
 Choose your head, and copy the "Value" down in the section "For Developers".<br>
+If this is set empty or 'none', the recipe will take the texture from HavenBag's configuration.<br>
 *(Only works when Item is set to PLAYER_HEAD)*<br>
 String value. `'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvODI4ZDZkMGVhNDY0MjJiYTE0OTAyYzc0M2MwMjRjMGIyNGJlMDYyZTRlYmRlMzA2MzVmYTA3ZjVmNDIzYzA5NCJ9fX0='` 
 
