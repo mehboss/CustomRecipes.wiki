@@ -43,7 +43,8 @@ RecipeName:
 
 ### Recipe Header
 `RecipeName:`<br>
-This must be the same as the name of the recipe file, without `.yml`.
+This must be the same as the name of the recipe file, without `.yml`.<br>
+(CaPs sensitive)
 
 ### Enabled
 Whether or not this recipe is enabled.<br>
