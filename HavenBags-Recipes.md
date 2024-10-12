@@ -1,4 +1,4 @@
-**DRAFT**
+**DRAFT** - Work in progress
 ***
 
 # Creating New HavenBags Recipes
@@ -51,8 +51,8 @@ Boolean value. `true` / `false`
 
 ### Shapeless
 Whether the recipe should be Shaped or Shapeless.<br>
-Shaped: The recipe must be put exactly the way described in [**ItemCrafting**](https://github.com/mehboss/CustomRecipes/wiki/Custom-Recipe#itemcrafting).<br>
-Shapeless: Items can be anywhere inside the crafting table, regardless of shape in [**ItemCrafting**](https://github.com/mehboss/CustomRecipes/wiki/Custom-Recipe#itemcrafting).<br>
+Shaped: The recipe must be put exactly the way described in [**ItemCrafting**](https://github.com/mehboss/CustomRecipes/wiki/HavenBags-Recipes#itemcrafting).<br>
+Shapeless: Items can be anywhere inside the crafting table, regardless of shape in [**ItemCrafting**](https://github.com/mehboss/CustomRecipes/wiki/HavenBags-Recipes#itemcrafting).<br>
 Boolean value. `true` / `false`
 
 ### Identifier
@@ -98,8 +98,8 @@ Boolean value. `true` / `false`
 
 ### ItemCrafting
 Shape of the recipe in any crafting table.<br>
-If the recipe is marked [**Shapeless**](https://github.com/mehboss/CustomRecipes/wiki/Custom-Recipe#shapeless) the position of each ingredient is ignored.<br>
-Entries into this are the letters defined in [**Ingredients**](https://github.com/mehboss/CustomRecipes/wiki/Custom-Recipe#ingredients).<br>
+If the recipe is marked [**Shapeless**](https://github.com/mehboss/CustomRecipes/wiki/HavenBags-Recipes#shapeless) the position of each ingredient is ignored.<br>
+Entries into this are the letters defined in [**Ingredients**](https://github.com/mehboss/CustomRecipes/wiki/HavenBags-Recipes#ingredients).<br>
 String List value.
 ```yaml
 - 'LLL'
