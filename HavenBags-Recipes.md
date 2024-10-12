@@ -55,7 +55,6 @@ Boolean value. `true` / `false`
 
 ### Identifier
 Unique identification of the custom item.<br>
-Can be used in places such as other recipes.<br>
 String value. `'SampleText'` 
 
 ### Permission
