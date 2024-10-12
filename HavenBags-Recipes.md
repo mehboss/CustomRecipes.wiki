@@ -55,7 +55,7 @@ Boolean value. `true` / `false`
 
 ### Identifier
 Unique identification of the custom item.<br>
-You MUST keep the identifier prefix "havenbags-" in order for CR to detect that it is a haven bag
+You MUST keep the identifier prefix "havenbags-" in order for CR to detect that it is a haven bag.<br>
 String value. `'havenbags-SampleText'` 
 
 ### Permission
