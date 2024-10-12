@@ -11,7 +11,7 @@ These recipes are specifically for the plugin [**HavenBags**](https://www.spigot
 RecipeName: 
   Enabled: true
   Shapeless: false
-  Identifier: 'havenbags_custom_boundbag1'
+  Identifier: 'havenbags-custom_boundbag1'
   Permission: 'crecipe.recipe.boundbag1'
   Item: PLAYER_HEAD
   Bag-Texture: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNGNiM2FjZGMxMWNhNzQ3YmY3MTBlNTlmNGM4ZTliM2Q5NDlmZGQzNjRjNjg2OTgzMWNhODc4ZjA3NjNkMTc4NyJ9fX0='
@@ -55,7 +55,8 @@ Boolean value. `true` / `false`
 
 ### Identifier
 Unique identification of the custom item.<br>
-String value. `'SampleText'` 
+You MUST keep the identifier prefix "havenbags-" in order for CR to detect that it is a haven bag
+String value. `'havenbags-SampleText'` 
 
 ### Permission
 If defined, this permission is required in order to craft this recipe.<br>
