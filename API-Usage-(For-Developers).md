@@ -1,134 +1,23 @@
-# Creating New HavenBags Recipes
-All recipes are located in `../plugins/CustomRecipes/recipes`.<br>
-To create your own, simply copy any of the template ones, and change their values.<br>
-Down below you can find information regarding each config entry.
+# RecipeUtil API Usage Guide
 
-These recipes are specifically for the plugin [**HavenBags**](https://www.spigotmc.org/resources/havenbags-shulker-like-player-bound-bags-1-17-1-21-1.110420/).<br>
-*(Requires HavenBags v1.25.0 or newer in order to work)*
+This guide will help you understand how to use the `RecipeUtil` class for creating and managing custom recipes in your Minecraft plugin. The `RecipeUtil` class allows for easy addition, removal, and retrieval of recipes, along with handling their ingredients and crafting results.
 
-## Structure
-```yaml
-RecipeName: 
-  Enabled: true
-  Shapeless: false
-  Identifier: 'havenbags-custom_boundbag1'
-  Permission: 'crecipe.recipe.boundbag1'
-  Item: PLAYER_HEAD
-  Bag-Texture: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNGNiM2FjZGMxMWNhNzQ3YmY3MTBlNTlmNGM4ZTliM2Q5NDlmZGQzNjRjNjg2OTgzMWNhODc4ZjA3NjNkMTc4NyJ9fX0='
-  Custom-Model-Data: 0
-  Bag-Size: 3
-  Can-Bind: true
-  ItemCrafting:
-   - 'LLL'
-   - 'LDL'
-   - 'LLL'
-  Ingredients:
-    D:
-      Material: DIAMOND
-      Identifier: none
-      Amount: 1
-      Name: 'Diamond Shrine'
-    L:
-      Material: 'LEATHER'
-      Identifier: none
-      Amount: 2
-      Name: 'Rough Leather'
-  Disabled-Worlds: []
-```
+## 1. Overview of the `RecipeUtil` Class
 
-## Config Values
+The `RecipeUtil` class contains methods to manage recipes, including adding, removing, and retrieving them. Each recipe can have a name, a set of ingredients, a result item, and additional metadata like tags.
 
-### Recipe Header
-`RecipeName:`<br>
-This must be the same as the name of the recipe file, without `.yml`.<br>
-(CaPs sensitive)
+### Key Components:
 
-### Enabled
-Whether or not this recipe is enabled.<br>
-Boolean value. `true` / `false`
+- **Recipe Management**: Add, remove, and retrieve recipes.
+- **Ingredient Handling**: Define and manage the ingredients needed for crafting.
+- **Recipe Types**: Support for both shaped and shapeless recipes.
+- **NBT Support**: Set custom tags on items using NBT (Named Binary Tag).
 
-### Shapeless
-Whether the recipe should be Shaped or Shapeless.<br>
-Shaped: The recipe must be put exactly the way described in [**ItemCrafting**](https://github.com/mehboss/CustomRecipes/wiki/HavenBags-Recipes#itemcrafting).<br>
-Shapeless: Items can be anywhere inside the crafting table, regardless of shape in [**ItemCrafting**](https://github.com/mehboss/CustomRecipes/wiki/HavenBags-Recipes#itemcrafting).<br>
-Boolean value. `true` / `false`
+## 2. Adding a Recipe
 
-### Identifier
-Unique identification of the custom item.<br>
-You MUST keep the identifier prefix "havenbags-" in order for CR to detect that it is a haven bag.<br>
-String value. `'havenbags-SampleText'` 
+### Step 1: Create an Instance of `RecipeUtil`
 
-### Permission
-If defined, this permission is required in order to craft this recipe.<br>
-String value. `'SampleText'` 
+Before you can add a recipe, you need to create an instance of the `RecipeUtil` class.
 
-### Item
-The material of the crafted item.<br>
-You can find all accepted materials here: https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Material.html<br>
-*(Material names may be different in older versions of Minecraft.)*<br>
-String value. `'SampleText'` 
-
-### Bag-Texture
-The texture of the crafted bag.<br>
-You can find a plethera of heads to choose from on [Minecraft-Heads](https://minecraft-heads.com/custom-heads).<br>
-Choose your head, and copy the "Value" down in the section "For Developers".<br>
-If this is set empty or 'none', the recipe will take the texture from HavenBag's configuration.<br>
-*(Only works when Item is set to PLAYER_HEAD)*<br>
-String value. `'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvODI4ZDZkMGVhNDY0MjJiYTE0OTAyYzc0M2MwMjRjMGIyNGJlMDYyZTRlYmRlMzA2MzVmYTA3ZjVmNDIzYzA5NCJ9fX0='` 
-
-### Custom-Model-Data
-The CustomModelData value of the crafted bag.<br>
-Used to specify a specific texture from a custom resourcepack.<br>
-If set to 0 it will be ignored.<br>
-*(Only works when Item is **NOT** set to PLAYER_HEAD)*<br>
-Number value. `1234567` 
-
-### Bag-Size
-The size of the crafted bag.<br>
-Used to specify how many rows of slots the bag should contain.<br>
-*(if set to 3, the bag would have 27 slots. Cannot be higher or lower than 1-6)*<br>
-Number value. `3` 
-
-### Can-Bind
-Whether the crafted bag can bind.<br>
-Used to specify if the bag can be used by everyone, or only the player it binds to.<br>
-*(if set to false, everyone can use the bag)*<br>
-Boolean value. `true` / `false`
-
-### ItemCrafting
-Shape of the recipe in any crafting table.<br>
-If the recipe is marked [**Shapeless**](https://github.com/mehboss/CustomRecipes/wiki/HavenBags-Recipes#shapeless) the position of each ingredient is ignored.<br>
-Entries into this are the letters defined in [**Ingredients**](https://github.com/mehboss/CustomRecipes/wiki/HavenBags-Recipes#ingredients).<br>
-String List value.
-```yaml
-- 'LLL'
-- 'LDL'
-- 'LLL'
-```
-*NOTE: X is always used to define air/empty.*
-
-### Ingredients
-Ingredients used in the recipe.<br>
-Section values.
-```yaml
-D: #Ingredient Identification
- Material: 'DIAMOND'
- Identifier: #Ingredient must have this identifier. Helpful for making custom items craft more custom items. Overrides name. (Can be left empty to ignore)
- Amount: 1
- Name: 'Diamond Shrine' #Ingredient must have this custom name. (Can be left empty to ignore)
-L: #Ingredient Identification
- Material: 'LEATHER'
- Identifier: #Ingredient must have this identifier. Helpful for making custom items craft more custom items. Overrides name. (Can be left empty to ignore)
- Amount: 2
- Name: 'Rough Leather' #Ingredient must have this custom name. (Can be left empty to ignore)
-```
-
-### Disabled-Worlds
-Worlds that this recipe can not be crafted in. Message configuration is found in the blacklisted.yml <br>
-String List value.
-```yml
-Disabled-Worlds:
- - Worldname
- - Worldname_nether
- - Worldname_the_end
-```
+```java
+RecipeUtil recipeUtil = new RecipeUtil();
