@@ -30,10 +30,10 @@ public class OtherPlugin {
 
     public void addCustomRecipe() {
         // Access YourPlugin's instance
-        YourPlugin plugin = (YourPlugin) Bukkit.getPluginManager().getPlugin("YourPlugin");
+        YourPlugin plugin = (YourPlugin) Bukkit.getPluginManager().getPlugin("CustomRecipes");
         
         if (plugin != null) {
-            // Get the RecipeUtil instance from your plugin
+            // Get the RecipeUtil instance from CR
             RecipeUtil recipeUtil = plugin.getRecipeUtil();
 
             // Create a new recipe and add it
