@@ -63,11 +63,21 @@ recipe.setType(Recipe.RecipeType.SHAPED);
 ItemStack resultItem = new ItemStack(Material.DIAMOND);
 recipe.setResult(resultItem);
 
-// Add ingredients
-recipe.addIngredient(new Ingredient("X", Material.IRON_INGOT));
-recipe.addIngredient(new Ingredient("Y", Material.GOLD_INGOT));
+// Define ingredients
+Material iron = Material.IRON_INGOT;
+Ingredient ironIngredient = new Ingredient(iron);
+ironIngredient.setAbbreviation("I");
 
-// Set a tag (optional)
+Material iron = Material.GOLD_INGOT;
+Ingredient goldIngredient = new Ingredient(gold);
+goldIngredient.setAbbreviation("G");
+goldIngredient.setDisplayName("Pure Gold"); // adds displayname requirement
+
+// Add the ingredients to recipe
+recipe.addIngredient(goldIngredient);
+recipe.addIngredient(ironIngredient);
+
+// Set a tag (NameSpacedKey - Required)
 recipe.setTag("my_custom_tag");
 ### Step 3: Add the Recipe to RecipeUtil
 After defining the recipe, add it to the RecipeUtil instance:
@@ -213,6 +223,7 @@ boolean isEmpty()
 boolean hasDisplayName()
 boolean hasIdentifier()
 
+void setAbbreviation(String abbreviation)
 void setDisplayName(String displayName)
 void setIdentifier(String identifier)
 void setSlot(int slot)
