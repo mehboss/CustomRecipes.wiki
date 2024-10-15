@@ -17,10 +17,36 @@ The `RecipeUtil` class contains methods to manage recipes, including adding, rem
 
 ### Step 1: Create an Instance of `RecipeUtil`
 
-Before you can add a recipe, you need to create an instance of the `RecipeUtil` class.
+Before you can add a recipe, you need to get an instance of the `RecipeUtil` class.
 
 ```java
-RecipeUtil recipeUtil = new RecipeUtil();
+import me.mehboss.recipe.YourPlugin;
+import me.mehboss.utils.RecipeUtil;
+import me.mehboss.utils.RecipeUtil.Recipe;
+import org.bukkit.Bukkit;
+import org.bukkit.Material;
+
+public class OtherPlugin {
+
+    public void addCustomRecipe() {
+        // Access YourPlugin's instance
+        YourPlugin plugin = (YourPlugin) Bukkit.getPluginManager().getPlugin("YourPlugin");
+        
+        if (plugin != null) {
+            // Get the RecipeUtil instance from your plugin
+            RecipeUtil recipeUtil = plugin.getRecipeUtil();
+
+            // Create a new recipe and add it
+            Recipe newRecipe = new Recipe("my_custom_recipe");
+            newRecipe.setResult(new ItemStack(Material.DIAMOND));
+            recipeUtil.addRecipe(newRecipe);
+
+            plugin.getLogger().info("Custom recipe added by OtherPlugin!");
+        } else {
+            Bukkit.getLogger().warning("YourPlugin not found!");
+        }
+    }
+}
 ```
 
 ### Step 2: Define a Recipe
