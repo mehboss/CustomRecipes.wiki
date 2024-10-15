@@ -141,3 +141,63 @@ public void setupRecipes() {
     }
 }
 ```
+### 11. Getters and Setters
+Here’s a list of all the getters and setters you can use in the RecipeUtil and Ingredient classes:
+
+## RecipeUtil Getters and Setters
+Getters:
+```java
+HashMap<String, Recipe> getRecipeList()
+Recipe getRecipe(String recipeName)
+Collection<ItemStack> getRecipeResults()
+Set<String> getRecipeNames()
+```
+```java
+Setters:
+void addRecipe(Recipe recipe)
+void removeRecipe(String recipeName)
+void addRecipes()
+void reloadRecipes()
+void clearDuplicates()
+```
+```java
+## Recipe Getters and Setters
+Getters:
+String getName()
+String getRow(int i)
+RecipeType getType()
+String getTag()
+ItemStack getResult()
+List<Ingredient> getIngredients()
+```
+```java
+Setters:
+void setRow(int i, String row)
+void setType(RecipeType type)
+void setTag(String tag)
+void setResult(ItemStack result)
+void addIngredient(Ingredient ingredient)
+void setIgnoreData(boolean ignoreData)
+void setIgnoreModelData(boolean ignoreModelData)
+```
+```java
+## Ingredient Getters and Setters
+Getters:
+Material getMaterial()
+String getAbbreviation()
+String getDisplayName()
+String getIdentifier()
+int getSlot()
+int getAmount()
+boolean isEmpty()
+boolean hasDisplayName()
+boolean hasIdentifier()
+```
+```java
+Setters:
+void setDisplayName(String displayName)
+void setIdentifier(String identifier)
+void setSlot(int slot)
+void setAmount(int amount)
+void setEmpty(boolean isEmpty)
+```
