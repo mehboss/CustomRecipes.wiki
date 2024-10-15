@@ -152,17 +152,19 @@ Recipe getRecipe(String recipeName)
 Collection<ItemStack> getRecipeResults()
 Set<String> getRecipeNames()
 ```
-```java
+
 Setters:
+```java
 void addRecipe(Recipe recipe)
 void removeRecipe(String recipeName)
 void addRecipes()
 void reloadRecipes()
 void clearDuplicates()
 ```
-```java
+
 ## Recipe Getters and Setters
 Getters:
+```java
 String getName()
 String getRow(int i)
 RecipeType getType()
@@ -170,8 +172,9 @@ String getTag()
 ItemStack getResult()
 List<Ingredient> getIngredients()
 ```
-```java
+
 Setters:
+```java
 void setRow(int i, String row)
 void setType(RecipeType type)
 void setTag(String tag)
@@ -180,9 +183,10 @@ void addIngredient(Ingredient ingredient)
 void setIgnoreData(boolean ignoreData)
 void setIgnoreModelData(boolean ignoreModelData)
 ```
-```java
+
 ## Ingredient Getters and Setters
 Getters:
+```java
 Material getMaterial()
 String getAbbreviation()
 String getDisplayName()
@@ -193,8 +197,9 @@ boolean isEmpty()
 boolean hasDisplayName()
 boolean hasIdentifier()
 ```
-```java
+
 Setters:
+```java
 void setDisplayName(String displayName)
 void setIdentifier(String identifier)
 void setSlot(int slot)
