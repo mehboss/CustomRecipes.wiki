@@ -1,6 +1,6 @@
 # RecipeUtil API Usage Guide
 
-This guide will help you understand how to use the `RecipeUtil` class for creating and managing custom recipes in your Minecraft plugin. The `RecipeUtil` class allows for easy addition, removal, and retrieval of recipes, along with handling their ingredients and crafting results.
+This guide will help you understand how to use the `RecipeUtil` class for creating and managing custom recipes in your plugin. The `RecipeUtil` class allows for easy addition, removal, and retrieval of recipes, along with handling their ingredients and crafting results.
 
 ## 1. Overview of the `RecipeUtil` Class
 
