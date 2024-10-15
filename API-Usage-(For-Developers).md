@@ -48,7 +48,7 @@ After defining the recipe, add it to the RecipeUtil instance:
 
 recipeUtil.addRecipe(recipe);
 ```
-3. Retrieving a Recipe
+## 3. Retrieving a Recipe
 You can retrieve a recipe by its name using the getRecipe method:
 
 ```java
@@ -57,14 +57,14 @@ if (retrievedRecipe != null) {
     // Do something with the recipe
 }
 ```
-4. Removing a Recipe
+## 4. Removing a Recipe
 To remove a recipe, simply call the removeRecipe method with the recipe name:
 
 ```java
 recipeUtil.removeRecipe("custom_crafting");
 ```
 
-5. Accessing All Recipes
+## 5. Accessing All Recipes
 You can get a list of all recipes stored in the RecipeUtil instance:
 
 ```java
@@ -73,7 +73,7 @@ for (String recipeName : allRecipes.keySet()) {
     System.out.println("Recipe Name: " + recipeName);
 }
 ```
-6. Handling Recipe Results
+## 6. Handling Recipe Results
 To get all results from the recipes, use the getRecipeResults method:
 
 ```java
@@ -82,19 +82,19 @@ for (ItemStack result : results) {
     System.out.println("Recipe Result: " + result.getType());
 }
 ```
-7. Clearing Duplicates
+## 7. Clearing Duplicates
 If you're reloading recipes, you might want to clear duplicates before adding new ones:
 
 ```java
 recipeUtil.clearDuplicates();
 ```
-8. Reloading Recipes
+## 8. Reloading Recipes
 To reload recipes from your API, use the following method:
 
 ```java
 recipeUtil.reloadRecipes();
 ```
-### 9. Ingredient Class
+## 9. Ingredient Class
 Creating Ingredients
 You can create ingredients using the Ingredient class. Each ingredient can have properties like material, abbreviation, display name, and amount:
 
@@ -113,7 +113,7 @@ String abbreviation = ingredient.getAbbreviation(); // Get the abbreviation
 int amount = ingredient.getAmount(); // Get the amount
 String displayName = ingredient.getDisplayName(); // Get the display name
 ```
-### 10. Example Usage
+## 10. Example Usage
 Here’s a complete example that shows how to add a recipe and print all recipes in the console:
 
 ```java
@@ -141,5 +141,3 @@ public void setupRecipes() {
     }
 }
 ```
-Conclusion
-The RecipeUtil class provides a powerful way to manage custom recipes in your Minecraft plugin. By following this guide, you should be able to create, modify, and manage recipes easily. Customize your recipes to enhance gameplay and provide unique crafting options for players!
