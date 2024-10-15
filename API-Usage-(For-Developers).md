@@ -82,11 +82,11 @@ for (ItemStack result : results) {
     System.out.println("Recipe Result: " + result.getType());
 }
 ```
-## 7. Clearing Duplicates
-If you're reloading recipes, you might want to clear duplicates before adding new ones:
+## 7. Adding Recipes
+Once you're done creating the recipes, you can add them to the server.
 
 ```java
-recipeUtil.clearDuplicates();
+recipeUtil.addRecipes();
 ```
 ## 8. Reloading Recipes
 To reload recipes from your API, use the following method:
