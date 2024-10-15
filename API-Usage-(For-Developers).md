@@ -21,3 +21,123 @@ Before you can add a recipe, you need to create an instance of the `RecipeUtil` 
 
 ```java
 RecipeUtil recipeUtil = new RecipeUtil();
+Step 2: Define a Recipe
+To define a recipe, create an instance of the Recipe class and set its properties, including ingredients and the result item.
+
+java
+Copy code
+Recipe recipe = new Recipe("custom_crafting");
+recipe.setRow(1, "XXX");
+recipe.setRow(2, "XYX");
+recipe.setRow(3, "XXX");
+recipe.setType(Recipe.RecipeType.SHAPED);
+
+// Define the result item
+ItemStack resultItem = new ItemStack(Material.DIAMOND);
+recipe.setResult(resultItem);
+
+// Add ingredients
+recipe.addIngredient(new Ingredient("X", Material.IRON_INGOT));
+recipe.addIngredient(new Ingredient("Y", Material.GOLD_INGOT));
+
+// Set a tag (optional)
+recipe.setTag("my_custom_tag");
+Step 3: Add the Recipe to RecipeUtil
+After defining the recipe, add it to the RecipeUtil instance:
+
+java
+Copy code
+recipeUtil.addRecipe(recipe);
+3. Retrieving a Recipe
+You can retrieve a recipe by its name using the getRecipe method:
+
+java
+Copy code
+Recipe retrievedRecipe = recipeUtil.getRecipe("custom_crafting");
+if (retrievedRecipe != null) {
+    // Do something with the recipe
+}
+4. Removing a Recipe
+To remove a recipe, simply call the removeRecipe method with the recipe name:
+
+java
+Copy code
+recipeUtil.removeRecipe("custom_crafting");
+5. Accessing All Recipes
+You can get a list of all recipes stored in the RecipeUtil instance:
+
+java
+Copy code
+HashMap<String, Recipe> allRecipes = recipeUtil.getRecipeList();
+for (String recipeName : allRecipes.keySet()) {
+    System.out.println("Recipe Name: " + recipeName);
+}
+6. Handling Recipe Results
+To get all results from the recipes, use the getRecipeResults method:
+
+java
+Copy code
+Collection<ItemStack> results = recipeUtil.getRecipeResults();
+for (ItemStack result : results) {
+    System.out.println("Recipe Result: " + result.getType());
+}
+7. Clearing Duplicates
+If you're reloading recipes, you might want to clear duplicates before adding new ones:
+
+java
+Copy code
+recipeUtil.clearDuplicates();
+8. Reloading Recipes
+To reload recipes from your API, use the following method:
+
+java
+Copy code
+recipeUtil.reloadRecipes();
+9. Ingredient Class
+Creating Ingredients
+You can create ingredients using the Ingredient class. Each ingredient can have properties like material, abbreviation, display name, and amount:
+
+java
+Copy code
+Ingredient ingredient = new Ingredient("X", Material.IRON_INGOT);
+ingredient.setDisplayName("Iron Ingot");
+ingredient.setAmount(1);
+Accessing Ingredient Properties
+You can access various properties of the ingredient:
+
+java
+Copy code
+Material material = ingredient.getMaterial(); // Get the material
+String abbreviation = ingredient.getAbbreviation(); // Get the abbreviation
+int amount = ingredient.getAmount(); // Get the amount
+String displayName = ingredient.getDisplayName(); // Get the display name
+10. Example Usage
+Here’s a complete example that shows how to add a recipe and print all recipes in the console:
+
+java
+Copy code
+public void setupRecipes() {
+    RecipeUtil recipeUtil = new RecipeUtil();
+
+    // Create a new recipe
+    Recipe recipe = new Recipe("custom_crafting");
+    recipe.setRow(1, "XXX");
+    recipe.setRow(2, "XYX");
+    recipe.setRow(3, "XXX");
+    recipe.setType(Recipe.RecipeType.SHAPED);
+    recipe.setResult(new ItemStack(Material.DIAMOND));
+
+    // Add ingredients
+    recipe.addIngredient(new Ingredient("X", Material.IRON_INGOT));
+    recipe.addIngredient(new Ingredient("Y", Material.GOLD_INGOT));
+    
+    // Add the recipe to the RecipeUtil
+    recipeUtil.addRecipe(recipe);
+
+    // Print all recipes
+    for (String name : recipeUtil.getRecipeNames()) {
+        System.out.println("Recipe: " + name);
+    }
+}
+Conclusion
+The RecipeUtil class provides a powerful way to manage custom recipes in your Minecraft plugin. By following this guide, you should be able to create, modify, and manage recipes easily. Customize your recipes to enhance gameplay and provide unique crafting options for players!
