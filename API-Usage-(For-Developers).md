@@ -141,10 +141,10 @@ public void setupRecipes() {
     }
 }
 ```
-### 11. Getters and Setters
+## 11. Getters and Setters
 Here’s a list of all the getters and setters you can use in the RecipeUtil and Ingredient classes:
 
-## RecipeUtil Getters and Setters
+### 1. RecipeUtil Getters and Setters
 Getters:
 ```java
 HashMap<String, Recipe> getRecipeList()
@@ -162,7 +162,7 @@ void reloadRecipes()
 void clearDuplicates()
 ```
 
-## Recipe Getters and Setters
+### 2. Recipe Getters and Setters
 Getters:
 ```java
 String getName()
@@ -184,7 +184,7 @@ void setIgnoreData(boolean ignoreData)
 void setIgnoreModelData(boolean ignoreModelData)
 ```
 
-## Ingredient Getters and Setters
+### 3. Ingredient Getters and Setters
 Getters:
 ```java
 Material getMaterial()
