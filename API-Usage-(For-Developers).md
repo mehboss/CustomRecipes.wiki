@@ -145,25 +145,19 @@ public void setupRecipes() {
 Here’s a list of all the getters and setters you can use in the RecipeUtil and Ingredient classes:
 
 ### 1. RecipeUtil Getters and Setters
-Getters:
 ```java
 HashMap<String, Recipe> getRecipeList()
 Recipe getRecipe(String recipeName)
 Collection<ItemStack> getRecipeResults()
 Set<String> getRecipeNames()
-```
 
-Setters:
-```java
 void addRecipe(Recipe recipe)
 void removeRecipe(String recipeName)
 void addRecipes()
 void reloadRecipes()
-void clearDuplicates()
 ```
 
 ### 2. Recipe Getters and Setters
-Getters:
 ```java
 String getName()
 String getRow(int i)
@@ -171,10 +165,7 @@ RecipeType getType()
 String getTag()
 ItemStack getResult()
 List<Ingredient> getIngredients()
-```
 
-Setters:
-```java
 void setRow(int i, String row)
 void setType(RecipeType type)
 void setTag(String tag)
@@ -185,7 +176,6 @@ void setIgnoreModelData(boolean ignoreModelData)
 ```
 
 ### 3. Ingredient Getters and Setters
-Getters:
 ```java
 Material getMaterial()
 String getAbbreviation()
@@ -196,10 +186,7 @@ int getAmount()
 boolean isEmpty()
 boolean hasDisplayName()
 boolean hasIdentifier()
-```
 
-Setters:
-```java
 void setDisplayName(String displayName)
 void setIdentifier(String identifier)
 void setSlot(int slot)
