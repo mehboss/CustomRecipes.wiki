@@ -80,9 +80,12 @@ recipe.addIngredient(ironIngredient);
 
 // Set a tag (NameSpacedKey - Required)
 recipe.setTag("my_custom_tag");
+```
+
 ### Step 3: Add the Recipe to RecipeUtil
 After defining the recipe, add it to the RecipeUtil instance:
 
+```java
 recipeUtil.addRecipe(recipe);
 ```
 
