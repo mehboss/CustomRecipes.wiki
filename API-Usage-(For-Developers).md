@@ -104,7 +104,7 @@ The `createRecipe` method in the `RecipeUtil` class throws special exceptions if
 
 ## 4. Retrieving a Recipe
 
-You can retrieve a recipe by its name using the `getRecipe` method
+You can retrieve a recipe by its name using the `getRecipe` method:
 
 ```java
 Recipe retrievedRecipe = recipeUtil.getRecipe("custom_crafting");
