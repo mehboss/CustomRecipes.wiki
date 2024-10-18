@@ -1,3 +1,4 @@
+
 # RecipeUtil API Usage Guide
 
 This guide will help you understand how to use the `RecipeUtil` class for creating and managing custom recipes in your plugin. The `RecipeUtil` class allows for easy addition, removal, and retrieval of recipes, along with handling their ingredients and crafting results.
@@ -84,6 +85,7 @@ After defining the recipe, add it to the RecipeUtil instance:
 
 recipeUtil.addRecipe(recipe);
 ```
+
 ## 3. Retrieving a Recipe
 You can retrieve a recipe by its name using the getRecipe method:
 
@@ -93,6 +95,7 @@ if (retrievedRecipe != null) {
     // Do something with the recipe
 }
 ```
+
 ## 4. Removing a Recipe
 To remove a recipe, simply call the removeRecipe method with the recipe name:
 
@@ -109,6 +112,7 @@ for (String recipeName : allRecipes.keySet()) {
     System.out.println("Recipe Name: " + recipeName);
 }
 ```
+
 ## 6. Handling Recipe Results
 To get all results from the recipes, use the getRecipeResults method:
 
@@ -118,18 +122,21 @@ for (ItemStack result : results) {
     System.out.println("Recipe Result: " + result.getType());
 }
 ```
+
 ## 7. Adding Recipes
 Once you're done creating the recipes, you can add them to the server.
 
 ```java
 recipeUtil.addRecipes();
 ```
+
 ## 8. Reloading Recipes
 To reload recipes from your API, use the following method:
 
 ```java
 recipeUtil.reloadRecipes();
 ```
+
 ## 9. Ingredient Class
 Creating Ingredients
 You can create ingredients using the Ingredient class. Each ingredient can have properties like material, abbreviation, display name, and amount:
@@ -149,6 +156,7 @@ String abbreviation = ingredient.getAbbreviation(); // Get the abbreviation
 int amount = ingredient.getAmount(); // Get the amount
 String displayName = ingredient.getDisplayName(); // Get the display name
 ```
+
 ## 10. Example Usage
 Here’s a complete example that shows how to add a recipe and print all recipes in the console:
 
@@ -177,6 +185,7 @@ public void setupRecipes() {
     }
 }
 ```
+
 ## 11. Getters and Setters
 Here’s a list of all the getters and setters you can use in the RecipeUtil and Ingredient classes:
 
