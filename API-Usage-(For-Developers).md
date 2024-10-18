@@ -29,8 +29,8 @@ import org.bukkit.Material;
 public class OtherPlugin {
 
     public void addCustomRecipe() {
-        // Access YourPlugin's instance
-        YourPlugin plugin = (YourPlugin) Bukkit.getPluginManager().getPlugin("CustomRecipes");
+        // Access CustomRecipes instance
+        Plugin plugin = Bukkit.getPluginManager().getPlugin("CustomRecipes");
         
         if (plugin != null) {
             // Get the RecipeUtil instance from CR
@@ -43,7 +43,7 @@ public class OtherPlugin {
 
             plugin.getLogger().info("Custom recipe added by OtherPlugin!");
         } else {
-            Bukkit.getLogger().warning("YourPlugin not found!");
+            Bukkit.getLogger().warning("CustomRecipes plugin not found!");
         }
     }
 }
@@ -55,9 +55,9 @@ To define a recipe, create an instance of the Recipe class and set its propertie
 
 ```java
 Recipe recipe = new Recipe("custom_crafting");
-recipe.setRow(1, "XXX");
-recipe.setRow(2, "XYX");
-recipe.setRow(3, "XXX");
+recipe.setRow(1, "XIX");
+recipe.setRow(2, "IGI");
+recipe.setRow(3, "XIX");
 recipe.setType(Recipe.RecipeType.SHAPED); // Set the recipe type
 
 // Define the result item
@@ -80,8 +80,10 @@ recipe.addIngredient(ironIngredient);
 recipe.setCookTime(200); // Set the cook time (in ticks)
 recipe.setExperience(1.0f); // Set the furnace experience
 
-// Set a tag (NamespacedKey - Required)
-recipe.setTag("my_custom_tag");
+// Set a Key (NamespacedKey - Required)
+recipe.setKey("my_custom_tag");
+// Tags the recipe with special NBT data
+recipe.setTagged(true);
 ```
 
 ### Step 3: Add the Recipe to RecipeUtil
@@ -148,18 +150,10 @@ for (ItemStack result : results) {
 Once you're done creating the recipes, you can add them to the server.
 
 ```java
-recipeUtil.addRecipes();
-```
-
-## 9. Reloading Recipes
-
-To reload recipes from your API, use the following method:
-
-```java
 recipeUtil.reloadRecipes();
 ```
 
-## 10. Ingredient Class
+## 9. Ingredient Class
 
 ### Creating Ingredients
 
@@ -167,8 +161,9 @@ You can create ingredients using the `Ingredient` class. Each ingredient can hav
 
 ```java
 Ingredient ingredient = new Ingredient("X", Material.IRON_INGOT);
-ingredient.setDisplayName("Iron Ingot");
-ingredient.setAmount(1);
+ingredient.setDisplayName("Iron Ingot"); // Displayname requirement for crafting
+ingredient.setAmount(1); // Amount requirement for crafting
+ingredient.setIdentifier("EnchantedDiamond"); // Identifier requirement for crafting. Matches to an existing Recipe and its set tag
 ```
 
 ### Accessing Ingredient Properties
@@ -182,7 +177,7 @@ int amount = ingredient.getAmount(); // Get the amount
 String displayName = ingredient.getDisplayName(); // Get the display name
 ```
 
-## 11. Example Usage
+## 10. Example Usage
 
 Here’s a complete example that shows how to add a recipe and print all recipes in the console:
 
@@ -197,17 +192,32 @@ public void setupRecipes() {
     recipe.setRow(3, "XXX");
     recipe.setType(Recipe.RecipeType.SHAPED);
     recipe.setResult(new ItemStack(Material.DIAMOND));
+    recipe.setTag("custom_crafting");
 
     // Add ingredients
-    recipe.addIngredient(new Ingredient("X", Material.IRON_INGOT));
-    recipe.addIngredient(new Ingredient("Y", Material.GOLD_INGOT));
+    Ingredient customIron = new Ingredient("X", Material.IRON_INGOT);
+    customIron.setSlot(1);
+    customIron.setSlot(2);
+    customIron.setSlot(3);
+    customIron.setSlot(4);
+    customIron.setSlot(6);
+    customIron.setSlot(7);
+    customIron.setSlot(8);
+    customIron.setSlot(9);
+    recipe.addIngredient(customIron));
+
+    Ingredient customGold = new Ingredient("Y", Material.GOLD_INGOT);
+    customGold.setSlot(5);
+    recipe.addIngredient(customGold);
     
-    // Set cook time and furnace experience
+    // Set cook time and furnace experience if it was a furnace recipe
     recipe.setCookTime(200);
     recipe.setExperience(1.0f);
     
     // Add the recipe to the RecipeUtil
     recipeUtil.addRecipe(recipe);
+    // Adds the recipe to the server
+    recipeUtil.reloadRecipes();
 
     // Print all recipes
     for (String name : recipeUtil.getRecipeNames()) {
@@ -216,7 +226,7 @@ public void setupRecipes() {
 }
 ```
 
-## 12. Getters and Setters
+## 11. Getters and Setters
 
 Here’s a list of all the getters and setters you can use in the `RecipeUtil` and `Ingredient` classes:
 
