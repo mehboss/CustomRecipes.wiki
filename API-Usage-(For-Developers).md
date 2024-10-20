@@ -238,9 +238,9 @@ Recipe getRecipe(String recipeName)
 Collection<ItemStack> getRecipeResults()
 Set<String> getRecipeNames()
 
-void addRecipe(Recipe recipe)
+void createRecipe(Recipe recipe)
 void removeRecipe(String recipeName)
-void addRecipes()
+void addRecipe(Recipe recipe)
 void reloadRecipes()
 ```
 
