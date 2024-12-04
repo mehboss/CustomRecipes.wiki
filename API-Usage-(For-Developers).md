@@ -249,6 +249,7 @@ void reloadRecipes()
 ```java
 String getName()
 String getRow(int i)
+String getPerm()
 RecipeType getType()
 String getTag()
 ItemStack getResult()
@@ -257,6 +258,7 @@ Long getCooldown()
 
 boolean hasCooldown()
 
+void setPerm(String permission)
 void setRow(int i, String row)
 void setType(RecipeType type)
 void setTag(String tag)
