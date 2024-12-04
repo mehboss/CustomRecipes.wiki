@@ -253,6 +253,9 @@ RecipeType getType()
 String getTag()
 ItemStack getResult()
 List<Ingredient> getIngredients()
+Long getCooldown()
+
+boolean hasCooldown()
 
 void setRow(int i, String row)
 void setType(RecipeType type)
@@ -263,6 +266,7 @@ void setIgnoreData(boolean ignoreData)
 void setIgnoreModelData(boolean ignoreModelData)
 void setCookTime(int cooktime)
 void setExperience(float experience)
+void setCooldown(long i)
 ```
 
 ### 3. Ingredient Getters and Setters
@@ -274,11 +278,9 @@ String getDisplayName()
 String getIdentifier()
 int getSlot()
 int getAmount()
-long getCooldown()
 boolean isEmpty()
 boolean hasDisplayName()
 boolean hasIdentifier()
-boolean hasCooldown()
 
 void setAbbreviation(String abbreviation)
 void setDisplayName(String displayName)
@@ -286,5 +288,4 @@ void setIdentifier(String identifier)
 void setSlot(int slot)
 void setAmount(int amount)
 void setEmpty(boolean isEmpty)
-void setCooldown(long i)
 ```
