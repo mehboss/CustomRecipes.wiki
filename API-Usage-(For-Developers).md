@@ -254,10 +254,13 @@ RecipeType getType()
 String getTag()
 ItemStack getResult()
 List<Ingredient> getIngredients()
+List<String> getDisabledWorlds()
 Long getCooldown()
 
 boolean hasCooldown()
+boolean isConsume()
 
+void addDisabledWorld(String world)
 void setPerm(String permission)
 void setRow(int i, String row)
 void setType(RecipeType type)
@@ -269,6 +272,7 @@ void setIgnoreModelData(boolean ignoreModelData)
 void setCookTime(int cooktime)
 void setExperience(float experience)
 void setCooldown(long i)
+void setConsume(boolean consume)
 ```
 
 ### 3. Ingredient Getters and Setters
