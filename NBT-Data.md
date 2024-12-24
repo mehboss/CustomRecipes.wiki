@@ -5,6 +5,7 @@ This guide explains how to use the Custom-Tags section in ItemsAdder configurati
 Example: Set Mobs to an Empty Spawner
 
 yaml ```
+
 Custom-Tags:
   - path:
     - SpawnerID
