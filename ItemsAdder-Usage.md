@@ -39,7 +39,7 @@ CursedAxe:
       Name: '&oDiamond Shrine'
     B:
       Material: OAK_PLANKS
-      Identifier: itemsadder:cursedplanks
+      Identifier: itemsadder:cursedplank
       Amount: 1
       Name: '&oWooden Board'
   Custom-Tags: []
