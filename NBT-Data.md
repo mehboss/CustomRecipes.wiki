@@ -39,7 +39,7 @@ This configuration sets the leather armor color to red using the RGB value 16711
 
 # Key Notes
 
-## NBT Paths: The path field defines the specific NBT path for the property being set. Each segment of the path should be listed as an array item.
+### NBT Paths: The path field defines the specific NBT path for the property being set. Each segment of the path should be listed as an array item.
 
 ## Value Format: The value field specifies the value to assign at the specified NBT path. For nested structures, use arrays and key-value pairs as needed.
 
