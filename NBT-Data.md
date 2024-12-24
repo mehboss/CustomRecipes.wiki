@@ -42,25 +42,3 @@ This configuration sets the leather armor color to red using the RGB value 16711
 NBT Paths: The path field defines the specific NBT path for the property being set. Each segment of the path should be listed as an array item.
 
 Value Format: The value field specifies the value to assign at the specified NBT path. For nested structures, use arrays and key-value pairs as needed.
-
-Compatibility: Ensure that the NBT tags you use are compatible with the Minecraft version and the item or entity you are modifying.
-
-## Example Usage in Recipes
-
-To use a custom-tagged item as an ingredient in a recipe, ensure that the Identifier and Custom-Tags fields are included correctly:
-```yaml
-Ingredients:
-  S:
-    Material: itemsadder:Custom_Item
-    Identifier: 'CUSTOM_ITEM_ID'
-    Custom-Tags:
-      - path:
-        - AttributeModifiers
-        value:
-        - Name: CustomAttackDamage
-          AttributeName: generic.attackDamage
-          Amount: 100.0
-          Operation: 0
-          Slot: mainhand
-```
-This ensures that the ingredient in the recipe includes the specified NBT data.
