@@ -49,8 +49,11 @@ CursedAxe:
   Disabled-Worlds: []
 ```
 
-To use custom items in crafting recipes or other plugin features, the Identifier must follow this format:
+To use custom items in the crafting result or ingredients, you must include the supported plugin name divided by a hyphen.
+You may use them within the recipe result or ingredients identifier section.
+
 ```yaml
 itemsadder:Custom_Item
 ```
 Replace Custom_Item with the custom item's identifier (e.g., CURSED_SWORD in the example above).
+Reminder: The identifier section overrides other fields within the ingredient and seeks out an ItemStack with predefined data.
