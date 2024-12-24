@@ -8,7 +8,7 @@ Below is an example configuration for a custom item called **Cursed Axe**, along
 ```yaml
 CursedAxe: 
   Enabled: true
-  Shapeless: true
+  Shapeless: false
   Cooldown: -1
   Item: 'itemsadder:BEDROCK_AXE'
   Item-Damage: 'none'
@@ -16,7 +16,7 @@ CursedAxe:
   Placeable: true
   Ignore-Data: false
   Ignore-Model-Data: false
-  Custom-Tagged: true
+  Custom-Tagged: false
   Identifier: 'CURSED_AXE'
   Converter: none
   Permission: 'crecipe.recipe.cursedaxe'
