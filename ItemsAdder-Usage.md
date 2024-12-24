@@ -46,9 +46,11 @@ CursedAxe:
   Item-Flags: []
   Attribute: []
   Custom-Model-Data: none
-  Disabled-Worlds: []```
+  Disabled-Worlds: []
+```
 
 To use custom items in crafting recipes or other plugin features, the Identifier must follow this format:
 ```yaml
-itemsadder:Custom_Item```
+itemsadder:Custom_Item
+```
 Replace Custom_Item with the custom item's identifier (e.g., CURSED_SWORD in the example above).
