@@ -1,4 +1,4 @@
-# How to Use Custom Items with ItemsAdder
+# How to Use ItemAdder Custom Items
 
 This guide explains how to use and configure custom items with the ItemsAdder plugin. 
 Below is an example configuration for a custom item called **Cursed Axe**, along with key usage instructions.
