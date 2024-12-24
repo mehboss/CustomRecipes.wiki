@@ -4,7 +4,7 @@ This guide explains how to use the Custom-Tags section in ItemsAdder configurati
 
 Example: Set Mobs to an Empty Spawner
 
-yaml ```
+```yaml
 
 Custom-Tags:
   - path:
@@ -14,7 +14,7 @@ Custom-Tags:
 This configuration sets the SpawnerID to spawn a Zombie.
 
 Example: Add Attribute Modifier (Attack Damage)
-yaml ```
+```yaml
 Custom-Tags:
   - path:
     - AttributeModifiers
@@ -28,7 +28,7 @@ Custom-Tags:
 This configuration applies a custom attribute modifier that increases attack damage by 100.0 when the item is held in the main hand.
 
 Example: Set Leather Armor Color
-yaml ```
+```yaml
 Custom-Tags:
   - path:
     - display
@@ -48,7 +48,7 @@ Compatibility: Ensure that the NBT tags you use are compatible with the Minecraf
 Example Usage in Recipes
 
 To use a custom-tagged item as an ingredient in a recipe, ensure that the Identifier and Custom-Tags fields are included correctly:
-yaml ```
+```yaml
 Ingredients:
   S:
     Material: itemsadder:Custom_Item
