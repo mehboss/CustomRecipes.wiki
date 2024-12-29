@@ -1,16 +1,16 @@
 Create any recipe to make any item you desire. Anything found in-game can be done using CR! Use your imagination to make hundreds of custom items and recipes!
 
-## ▶ Custom Bag Crafting ([HavenBags](https://www.spigotmc.org/resources/havenbags-shulker-like-player-bound-bags-1-17-1-21-1.110420/))
+### ▶ Custom Bag Crafting ([HavenBags](https://www.spigotmc.org/resources/havenbags-shulker-like-player-bound-bags-1-17-1-21-1.110420/))
 In collaboration with Valorless, CustomRecipes support crafting of HavenBags! You can create custom crafting recipes to allow players to craft bags. You can read more on the [WIKI](http://%20https//github.com/mehboss/CustomRecipes/wiki/HavenBags-Recipes).
 Spoiler: Recipe Example
 
-▶ Separate Recipe Files
+## ▶ Separate Recipe Files
 All recipes are stored in their own file found in a 'recipes' folder. This makes for the best organization and makes it easier when working with tons of recipes.​
 
-▶ Furnace & Stonecutter Recipes
+## ▶ Furnace & Stonecutter Recipes
 Create furnace and stonecutter recipes. You must specify the converter type in your recipe file; the file should only have one ingredient for it to work.​
 
-▶ Per World Recipes
+## ▶ Per World Recipes
 You have the ability to disable your recipes in specific worlds while leaving them enabled for others allowing for per-world recipes. You can configure the resulting action within the blacklisted.yml file under the "recipe-disabled-message:" section.​
 
 ▶ Disable Server Recipes
