@@ -1,4 +1,4 @@
-# Using NBT Data with the 'Custom-Tags' Section in ItemsAdder
+# Using NBT Data with the 'Custom-Tags' Section
 
 This guide explains how to use the Custom-Tags section in ItemsAdder configuration to apply NBT data to custom items. Below are examples of how to use Custom-Tags to set various properties such as spawner IDs, attribute modifiers, and leather armor colors.
 
