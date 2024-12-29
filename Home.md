@@ -1,6 +1,6 @@
 Create any recipe to make any item you desire. Anything found in-game can be done using CR! Use your imagination to make hundreds of custom items and recipes!
 
-▶ Custom Bag Crafting ([HavenBags](https://www.spigotmc.org/resources/havenbags-shulker-like-player-bound-bags-1-17-1-21-1.110420/))
+# # ▶ Custom Bag Crafting ([HavenBags](https://www.spigotmc.org/resources/havenbags-shulker-like-player-bound-bags-1-17-1-21-1.110420/))
 In collaboration with Valorless, CustomRecipes support crafting of HavenBags! You can create custom crafting recipes to allow players to craft bags. You can read more on the [WIKI](http://%20https//github.com/mehboss/CustomRecipes/wiki/HavenBags-Recipes).
 Spoiler: Recipe Example
 
@@ -97,13 +97,16 @@ You also are defining your own permissions in the config to craft a custom recip
 
 ​▶ Supported Plugins
 [Haven Bags](https://www.spigotmc.org/resources/havenbags-shulker-like-player-bound-bags-1-17-1-21-1.110420/)
+
 [Advanced Enchantments](https://www.spigotmc.org/resources/1-17-1-21-1-%E2%AD%95-advancedenchantments-%E2%AD%90-450-custom-enchants-%E2%AD%90create-custom-enchantments-%E2%9C%85.43058/)
+
 [Eco Enchants](https://www.spigotmc.org/resources/ecoenchants-%E2%AD%95-250-enchantments-%E2%9C%85-create-custom-enchants-%E2%9C%A8-essentials-cmi-support.79573/)
+
 [PlaceholderAPI](https://www.spigotmc.org/resources/placeholderapi.6245/)
+
 [OtherDrops ](https://www.spigotmc.org/resources/otherdrops-best-free-custom-drop-manager.51793/)[(download here)](https://discordapp.com/channels/418432278113550337/659039791869853716/1295504779757228188)
-upload_2024-10-14_0-23-41.png
+
 [ItemsAdder](https://www.spigotmc.org/resources/%E2%9C%A8itemsadder%E2%AD%90emotes-mobs-items-armors-hud-gui-emojis-blocks-wings-hats-liquids.73355/)
-upload_2024-12-3_21-15-50.png​
 
 
 Create a .yml file in the 'recipes' folder
