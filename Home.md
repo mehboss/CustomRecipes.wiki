@@ -1,22 +1,8 @@
 Create any recipe to make any item you desire. Anything found in-game can be done using CR! Use your imagination to make hundreds of custom items and recipes!
 
-REPORT BUGS VIA [GITHUB](https://github.com/mehboss/CustomRecipes/issues), PM, OR JOIN OUR [DISCORD](https://discord.gg/HzdW6F5ECp). DO NOT POST ABOUT A BUG IN THE REVIEW SECTION
-
-[​IMG]
-[​IMG]
-English
-
-Russian
-
-
-
-
-[​IMG]​
-
 ▶ Custom Bag Crafting ([HavenBags](https://www.spigotmc.org/resources/havenbags-shulker-like-player-bound-bags-1-17-1-21-1.110420/))
 In collaboration with Valorless, CustomRecipes support crafting of HavenBags! You can create custom crafting recipes to allow players to craft bags. You can read more on the [WIKI](http://%20https//github.com/mehboss/CustomRecipes/wiki/HavenBags-Recipes).
 Spoiler: Recipe Example
-
 
 ▶ Separate Recipe Files
 All recipes are stored in their own file found in a 'recipes' folder. This makes for the best organization and makes it easier when working with tons of recipes.​
@@ -34,11 +20,6 @@ Blacklisting a recipe listens for the result while crafting, triggering any resp
 
 ▶ PlaceholderAPI Support
 Ability to use placeholders in the lore of your custom items via placeholderAPI. There are also custom plugin-sided placeholders found below. If you have any suggestions for more please let me know.
-
-**Requires PlaceholderAPI to be installed on your server.
-
-Other placeholders are found [here.](https://github.com/PlaceholderAPI/PlaceholderAPI/wiki/Placeholders)
-Spoiler: Current placeholders:
 
 ▶ Recipe Permissions
 Require a user to have specified permission in order to see or craft the custom recipe. Option to send a customized chat/action bar message along with it. ​
@@ -95,7 +76,6 @@ Rankup plugin support to add custom item requirements
 Support for custom item drop plugins.
 
 
-[​IMG]
 aliases: crecipes, customrecipe, customrecipes, customr, cr
 crecipe.help
 /crecipe - Displays the help page
@@ -113,56 +93,29 @@ crecipe.list
 /crecipe list - Lists all active custom recipes
 crecipe.admin
 /edititem - Help with managing item tags and data in-game​
-
 You also are defining your own permissions in the config to craft a custom recipe!
 
-​
-
-[​IMG]
-
+​▶ Supported Plugins
 [Haven Bags](https://www.spigotmc.org/resources/havenbags-shulker-like-player-bound-bags-1-17-1-21-1.110420/)
-[​IMG]
 [Advanced Enchantments](https://www.spigotmc.org/resources/1-17-1-21-1-%E2%AD%95-advancedenchantments-%E2%AD%90-450-custom-enchants-%E2%AD%90create-custom-enchantments-%E2%9C%85.43058/)
-[​IMG]
 [Eco Enchants](https://www.spigotmc.org/resources/ecoenchants-%E2%AD%95-250-enchantments-%E2%9C%85-create-custom-enchants-%E2%9C%A8-essentials-cmi-support.79573/)
-[​IMG]
 [PlaceholderAPI](https://www.spigotmc.org/resources/placeholderapi.6245/)
-[​IMG]
 [OtherDrops ](https://www.spigotmc.org/resources/otherdrops-best-free-custom-drop-manager.51793/)[(download here)](https://discordapp.com/channels/418432278113550337/659039791869853716/1295504779757228188)
 upload_2024-10-14_0-23-41.png
-
 [ItemsAdder](https://www.spigotmc.org/resources/%E2%9C%A8itemsadder%E2%AD%90emotes-mobs-items-armors-hud-gui-emojis-blocks-wings-hats-liquids.73355/)
 upload_2024-12-3_21-15-50.png​
 
 
-
-[​IMG]
 Create a .yml file in the 'recipes' folder
 Configure recipes into the file using the template
 Arrange ingredients how you desire.
 Add custom display names or other metadata
 Type '/crecipe reload' or restart your server.
 Craft your newly created recipe!
-( ! ) If you are wanting to use normal vanilla ingredients simply remove the custom name under each ingredient and remove custom meta data from your file ( ! )
-
 ​
-Spoiler: Blacklisted.yml
-Spoiler: Config.yml
-Spoiler: CursedPick.yml
-Spoiler: CursedSword.yml
-Spoiler: WheatSand.yml (furnace recipe)
-Spoiler: HavenBag.yml
-
-Any issues regarding CustomRecipes should be brought up via the discussion tab or PM. I will promptly respond to your concerns with an answer. I am open to any and all suggestions to further this plugin! Thank you! Please consider leaving a positive review if you are satisfied!
-
-
-[​IMG]
-FAIRHAVEN.NETHERRAIN.NET
-VIBEMC.XYZ
-ALPHABOXCORE.FALIXSRV.ME
-PM me to add your server here!
-
-[​IMG]
-
-[​IMG]
-Sponsored by Kinetic Hosting - Enjoy 15% off of your first month! Use code BOSS during checkout :)​
+Blacklisted.yml
+Config.yml
+CursedPick.yml
+CursedSword.yml
+WheatSand.yml (furnace recipe)
+HavenBag.yml
