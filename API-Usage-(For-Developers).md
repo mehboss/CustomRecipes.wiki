@@ -100,7 +100,7 @@ The `createRecipe` method in the `RecipeUtil` class throws special exceptions if
 
 - **Null or Missing NameSpacedKey**: Throws `InvalidRecipeException` if the recipe is null or does not have a NameSpacedKey set.
 - **Incorrect Recipe Type**: Throws `InvalidRecipeException` if the recipe is SHAPED or SHAPELESS and does not have 9 ingredients.
-- **Invalid Furnace or Stonecutter Recipe**: Throws `InvalidRecipeException` if a FURNACE or STONECUTTER recipe has more than 1 ingredient.
+- **Invalid Recipe Type**: Throws `InvalidRecipeException` if the recipe types have more than 2 ingredients.
 - **Invalid Result Item**: Throws `InvalidRecipeException` if the recipe result is null or set to AIR.
 - **Null Rows in Shaped Recipes**: Throws `InvalidRecipeException` if any row of a shaped recipe is null.
 
