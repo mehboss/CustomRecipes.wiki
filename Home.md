@@ -1,4 +1,4 @@
-Create any recipe to make any item you desire. Anything found in-game can be done using CR! Use your imagination to make hundreds of custom items and recipes!
+## Create any recipe to make any item you desire. Anything found in-game can be done using CR! Use your imagination to make hundreds of custom items and recipes!
 
 ### ▶ Custom Bag Crafting ([HavenBags](https://www.spigotmc.org/resources/havenbags-shulker-like-player-bound-bags-1-17-1-21-1.110420/))
 In collaboration with Valorless, CustomRecipes support crafting of HavenBags! You can create custom crafting recipes to allow players to craft bags. You can read more on the [WIKI](http://%20https//github.com/mehboss/CustomRecipes/wiki/HavenBags-Recipes).
