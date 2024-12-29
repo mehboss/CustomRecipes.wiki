@@ -10,7 +10,7 @@ The `RecipeUtil` class contains methods to manage recipes, including adding, rem
 
 - **Recipe Management**: Add, remove, and retrieve recipes.
 - **Ingredient Handling**: Define and manage the ingredients needed for crafting.
-- **Recipe Types**: Support for SHAPELESS, SHAPED, FURNACE, and STONECUTTER recipes.
+- **Recipe Types**: Support for SHAPELESS, SHAPED, FURNACE, BLASTFURNACE, SMOKER, CAMPFIRE, ANVIL, and STONECUTTER recipes.
 - **NBT Support**: Set custom tags on items using NBT (Named Binary Tag).
 
 ## 2. Adding a Recipe
