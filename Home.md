@@ -2,7 +2,6 @@
 
 ### ▶ Custom Bag Crafting ([HavenBags](https://www.spigotmc.org/resources/havenbags-shulker-like-player-bound-bags-1-17-1-21-1.110420/))
 In collaboration with Valorless, CustomRecipes support crafting of HavenBags! You can create custom crafting recipes to allow players to craft bags. You can read more on the [WIKI](http://%20https//github.com/mehboss/CustomRecipes/wiki/HavenBags-Recipes).
-Spoiler: Recipe Example
 
 ### ▶ Separate Recipe Files
 All recipes are stored in their own file found in a 'recipes' folder. This makes for the best organization and makes it easier when working with tons of recipes.​
