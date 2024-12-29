@@ -114,8 +114,13 @@ Type '/crecipe reload' or restart your server.
 Craft your newly created recipe!
 ​
 Blacklisted.yml
+
 Config.yml
+
 CursedPick.yml
+
 CursedSword.yml
+
 WheatSand.yml (furnace recipe)
+
 HavenBag.yml
