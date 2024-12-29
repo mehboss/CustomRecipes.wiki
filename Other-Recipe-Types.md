@@ -3,7 +3,7 @@ All recipes are located in 'plugins/CustomRecipes/recipes'.<br>
 To create your own, simply copy any of the template ones, and change their values.<br>
 Down below you can find information regarding each config entry.
 
-## Support Recipe Types
+## Supported Recipe Types
 FURNACE, BLASTFURNACE, SMOKER, CAMPFIRE, STONECUTTER, ANVIL, BREWING
 
 ## Structure
