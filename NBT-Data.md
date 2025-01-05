@@ -37,6 +37,17 @@ Custom-Tags:
 ```
 This configuration sets the leather armor color to red using the RGB value 16711680 (hex: #FF0000).
 
+## Example: Set Potion Types
+```yaml
+Custom-Tags:
+  - path:
+    - potion
+    value: STRENGTH
+    extended: true
+    upgraded: false
+```
+This configuration sets the potion type to a strength potion.
+
 # Key Notes
 
 NBT Paths: The path field defines the specific NBT path for the property being set. Each segment of the path should be listed as an array item.
