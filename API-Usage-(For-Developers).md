@@ -233,10 +233,13 @@ Here’s a list of all the getters and setters you can use in the `RecipeUtil` a
 ### 1. RecipeUtil Getters and Setters
 
 ```java
-HashMap<String, Recipe> getRecipeList()
+ArrayList<ItemStack> getAllResults()
+HashMap<String, Recipe> getAllRecipes()
 Recipe getRecipe(String recipeName)
-Collection<ItemStack> getRecipeResults()
 Set<String> getRecipeNames()
+Recipe getRecipeFromResult(ItemStack item)
+ItemStack getResultFromKey(String key)
+Recipe getRecipeFromKey(String key)
 
 void createRecipe(Recipe recipe)
 void removeRecipe(String recipeName)
@@ -258,12 +261,22 @@ Integer getIngredientSize()
 List<String> getDisabledWorlds()
 Long getCooldown()
 Ingredient getSlot()
+String getBookCategory()
+
 Float getExperience()
 Integer getCookTime()
+Integer getRepairCost()
 
+boolean isDiscoverable()
+boolean isExactChoice()
 boolean hasCooldown()
 boolean isConsume()
+boolean isPlaceable()
+boolean hasRepairCost()
 
+void setBookCategory(String category)
+void setDiscoverable(Boolean discoverable)
+void setExactChoice(Boolean exactChoice)
 void addDisabledWorld(String world)
 void setPerm(String permission)
 void setRow(int i, String row)
@@ -273,10 +286,13 @@ void setResult(ItemStack result)
 void addIngredient(Ingredient ingredient)
 void setIgnoreData(boolean ignoreData)
 void setIgnoreModelData(boolean ignoreModelData)
-void setCookTime(int cooktime)
-void setExperience(float experience)
+void setPlaceable(Boolean placeable)
 void setCooldown(long i)
 void setConsume(boolean consume)
+
+void setCookTime(int cooktime)
+void setExperience(float experience)
+void setRepairCost(int cost)
 ```
 
 ### 3. Ingredient Getters and Setters
