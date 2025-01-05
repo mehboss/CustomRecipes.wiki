@@ -60,7 +60,7 @@ Boolean value. `true` / `false`
 Not applicable for other recipe types.
 
 ### Item
-The ouput of the furnace smelt.<br>
+The output of the furnace smelt.<br>
 You can find all accepted materials here: https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Material.html<br>
 *(Material names may be different in older versions of Minecraft.)*<br>
 String value. `'SampleText'` 
