@@ -6,6 +6,7 @@ Below is an example configuration for a custom item called **Cursed Axe**, along
 ## IMPORTANT: 
 ExactChoice must be set to true in order for this to work properly.
 You have to disable the 'Crafting' section in the ItemsAdder configuration.
+
 ## Example Configuration: Cursed Sword
 
 ```yaml
