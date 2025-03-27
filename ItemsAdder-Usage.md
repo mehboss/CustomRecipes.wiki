@@ -3,6 +3,7 @@
 This guide explains how to use custom items within the 'ItemsAdder' plugin. 
 Below is an example configuration for a custom item called **Cursed Axe**, along with key usage instructions.
 
+IMPORTANT: ExactChoice must be set to true in order for this to work properly.
 ## Example Configuration: Cursed Sword
 
 ```yaml
@@ -14,6 +15,7 @@ CursedAxe:
   Item-Damage: 'none'
   Amount: 1
   Placeable: true
+  Exact-Choice: true
   Ignore-Data: false
   Ignore-Model-Data: false
   Custom-Tagged: false
