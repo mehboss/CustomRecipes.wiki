@@ -4,8 +4,8 @@ This guide explains how to use custom items within the 'ItemsAdder' plugin.
 Below is an example configuration for a custom item called **Cursed Axe**, along with key usage instructions.
 
 ## IMPORTANT: 
-ExactChoice must be set to true in order for this to work properly.
-You have to disable the 'Crafting' section in the ItemsAdder configuration.
+# ExactChoice must be set to true in order for this to work properly.
+# You have to disable the 'Crafting' section in the ItemsAdder configuration.
 
 ## Example Configuration: Cursed Sword
 
