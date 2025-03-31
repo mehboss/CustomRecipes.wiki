@@ -1,11 +1,11 @@
-# How to Use ItemAdder Custom Items
+# How to Use ItemAdder, ExecutableItems, and MythicMobs Custom Items
 
-This guide explains how to use custom items within the 'ItemsAdder' plugin. 
+This guide explains how to use custom items within the 'ItemsAdder' 'MythicMobs' and 'ExecutableItems' plugins. 
 Below is an example configuration for a custom item called **Cursed Axe**, along with key usage instructions.
 
 ## Required: 
 * ExactChoice must be set to true in order for this to work properly.
-* You have to disable the 'Crafting' section in the ItemsAdder configuration.
+* You have to disable the 'Crafting' section in the ItemsAdder configuration if using these custom items.
 
 ## Example Configuration: Cursed Sword
 
@@ -59,6 +59,8 @@ You may use them within the recipe result or ingredients identifier section.
 
 ```yaml
 itemsadder:Custom_Item
+executableitems:Custom_Item
+mythicmobs:Custom_Item
 ```
 Replace Custom_Item with the custom item's name.
 
