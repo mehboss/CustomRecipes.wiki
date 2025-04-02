@@ -48,6 +48,17 @@ Custom-Tags:
 ```
 This configuration sets the potion type to a strength potion.
 
+## Example: Set Enchanted Book Enchantments
+```yaml
+Custom-Tags:
+  - path:
+    - Enchantments
+    value:
+      sharpness: 5
+      efficiency: 4
+```
+This configuration results in an enchanted book with both sharpess 5 and efficiency 4.
+
 # Key Notes
 
 NBT Paths: The path field defines the specific NBT path for the property being set. Each segment of the path should be listed as an array item.
