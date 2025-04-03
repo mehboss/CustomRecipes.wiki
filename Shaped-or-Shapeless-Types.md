@@ -8,15 +8,20 @@ Down below you can find information regarding each config entry.
 CursedSword: 
   Enabled: true
   Shapeless: true
+  Cooldown: -1
   Item: 'DIAMOND_SWORD'
   Item-Damage: 'none'
   Amount: 1
   Placeable: true
   Ignore-Data: false
   Ignore-Model-Data: false
+  Exact-Choice: false
   Custom-Tagged: true
   Identifier: 'CURSED_SWORD'
+  Converter: none
   Permission: 'crecipe.recipe.cursedsword'
+  Auto-Discover-Recipe: true
+  Book-Category: 'MISC'
   Name: '&eCursed Sword'
   Lore:
    - '&fThe Cursed Sword'
@@ -24,22 +29,23 @@ CursedSword:
    - 'POISON:20:2'
   Hide-Enchants: true
   Enchantments:
-   - 'DURABILITY:300'
+   - 'DURABILITY:255'
   ItemCrafting:
-   - 'DDD'
-   - 'XPX'
-   - 'XPX'
+   - 'XDX'
+   - 'XBX'
+   - 'XBX'
   Ingredients:
     D:
       Material: DIAMOND
       Identifier: none
       Amount: 1
       Name: 'Diamond Shrine'
-    P:
+    B:
       Material: OAK_PLANKS
       Identifier: none
       Amount: 1
       Name: 'Wooden Board'
+  Custom-Tags: []
   Item-Flags: []
   Attribute: []
   Custom-Model-Data: none
