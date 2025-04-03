@@ -6,7 +6,7 @@ Down below you can find information regarding each config entry.
 ## Supported Recipe Types
 FURNACE, BLASTFURNACE, SMOKER, CAMPFIRE, STONECUTTER, ANVIL, BREWING
 
-## Structure
+## Furnace Recipe Structure
 ```yaml
 WheatSand:
   Enabled: false
