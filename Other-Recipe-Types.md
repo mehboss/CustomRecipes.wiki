@@ -8,40 +8,30 @@ FURNACE, BLASTFURNACE, SMOKER, CAMPFIRE, STONECUTTER, ANVIL, BREWING
 
 ## Structure
 ```yaml
-FurnaceExample: 
-  Enabled: true
-  Shapeless: true
-  Item: 'IRON_INGOT'
-  Item-Damage: 'none'
+WheatSand:
+  Enabled: false
+  Exact-Choice: true
+  Auto-Discover-Recipe: true
+  Book-Category: 'MISC'
+  Item: SAND
   Amount: 1
-  Placeable: true
-  Ignore-Data: false
-  Ignore-Model-Data: false
-  Custom-Tagged: true
-  Identifier: 'CURSED_IRON'
-  Permission: 'crecipe.recipe.cursediron'
-  Name: '&aCursed Iron'
-  Lore:
-   - '&fThe Cursed Iron'
-  Effects: []
-  Hide-Enchants: false
-  Enchantments: []
+  Identifier: WHEATSAND
+  Converter: FURNACE
+  Cooktime: 20
+  Experience: 1
   ItemCrafting:
-   - 'EXX'
-   - 'XXX'
-   - 'XXX'
+  - WXX
+  - XXX
+  - XXX
   Ingredients:
-    E:
-      Material: EMERALD
+    W:
+      Material: WHEAT_SEEDS
       Identifier: none
       Amount: 1
-      Name: 'none'
-# You can have a second ingredient, which will act as the burning fuel
-#
   Item-Flags: []
   Attribute: []
-  Custom-Model-Data: none
   Disabled-Worlds: []
+  Custom-Tags: []
 ```
 
 ## Config Values
