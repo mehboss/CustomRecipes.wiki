@@ -67,6 +67,8 @@ You may use them within the recipe result or ingredients identifier section.
 itemsadder:Custom_Item
 executableitems:Custom_Item
 mythicmobs:Custom_Item
+nexo:Custom_Item
+oraxen:Custom_Item
 ```
 Replace Custom_Item with the custom item's name.
 
