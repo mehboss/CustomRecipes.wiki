@@ -1,11 +1,11 @@
 # Custom Items From Other Plugins
 
 We currently support custom items from the following plugins:
-Oraxen
-Nexo
-ItemsAdder
-ExecutableItems
-MythicMobs
+* Oraxen
+* Nexo
+* ItemsAdder
+* ExecutableItems
+* MythicMobs
 
 Below is an example configuration for a custom item called **Cursed Axe**, along with key usage instructions.
 
