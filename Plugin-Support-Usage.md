@@ -1,6 +1,12 @@
-# How to Use ItemAdder, ExecutableItems, and MythicMobs Custom Items
+# Custom Items From Other Plugins
 
-This guide explains how to use custom items within the 'ItemsAdder' 'MythicMobs' and 'ExecutableItems' plugins. 
+We currently support custom items from the following plugins:
+Oraxen
+Nexo
+ItemsAdder
+ExecutableItems
+MythicMobs
+
 Below is an example configuration for a custom item called **Cursed Axe**, along with key usage instructions.
 
 ## Required: 
