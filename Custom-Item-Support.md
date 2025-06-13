@@ -6,6 +6,7 @@ We currently support custom items from the following plugins:
 * ItemsAdder
 * ExecutableItems
 * MythicMobs
+* MMOItems
 
 Below is an example configuration for a custom item called **Cursed Axe**, along with key usage instructions.
 
