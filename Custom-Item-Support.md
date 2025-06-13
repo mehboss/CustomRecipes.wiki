@@ -10,8 +10,8 @@ We currently support custom items from the following plugins:
 Below is an example configuration for a custom item called **Cursed Axe**, along with key usage instructions.
 
 ## Required: 
-* ExactChoice must be set to true in order for this to work properly.
-* You have to disable the 'Crafting' section in the ItemsAdder configuration if using these custom items.
+* ExactChoice must be set to true in order for this to work properly (excludes items from MythicMobs).
+* You have to disable the 'Crafting' section in the ItemsAdder configuration if using their custom items.
 
 ## Example Configuration: Cursed Sword
 
