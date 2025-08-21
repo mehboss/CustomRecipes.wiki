@@ -13,6 +13,7 @@ Below is an example configuration for a custom item called **Cursed Axe**, along
 ## Required: 
 * ExactChoice must be set to true in order for this to work properly (excludes items from MythicMobs).
 * You have to disable the 'Crafting' section in the ItemsAdder configuration if using their custom items.
+* If you use MythicMobs, and your item has custom model data, make sure you set PreventCrafting to false in your [MM configuration](https://git.mythiccraft.io/mythiccraft/mythiccrucible/-/wikis/Options)
 
 ## Example Configuration: Cursed Sword
 
