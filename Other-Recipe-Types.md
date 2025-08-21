@@ -17,7 +17,7 @@ WheatSand:
   Amount: 1
   Identifier: WHEATSAND
   Converter: FURNACE
-  Cooktime: 20
+  Cooktime: 20 # In ticks - 20 ticks per second
   Experience: 1
   ItemCrafting:
   - WXX
