@@ -118,7 +118,7 @@ Unique identification of the custom item.<br>
 Can be used in places such as other recipes.<br>
 String value. `'SampleText'` 
 
-### Converter
+### Converter*
 Defines what type of recipe it should be.<br>
 `SHAPED` `FURNACE` `BLASTFURNACE` `SMOKER` `CAMPFIRE` `STONECUTTER` `ANVIL` `& MORE`<br>
 String value. `'SampleText'` 
