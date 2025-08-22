@@ -160,9 +160,9 @@ String List value.
     Run-Commands:
      - 'give %crafter% diamond 1'
 ```
-Use `Commands: []` to not give the item any commands.<br>
-`Give-Item` dictates whether or not the output item is still granted to the crafter. Setting this to false ONLY performs the command.<be>
+`Give-Item` dictates whether or not the output item is still granted to the crafter. Setting this to false ONLY performs the command.<br>
 The placeholder `%crafter%` gets replaced with the player crafting your recipe.<br>
+Use `Commands: []` to not give the item any commands.<br>
 
 ### ItemCrafting
 Shape of the recipe in any crafting table.<br>
