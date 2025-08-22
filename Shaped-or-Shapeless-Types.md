@@ -151,7 +151,7 @@ String List value.
 Use `Enchantments: []` to not give the item any enchants.<br>
 You can find all accepted enchants here: https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/enchantments/Enchantment.html
 
-### Commands
+### Commands*
 Commands to be performed upon crafting an item.<br>
 String List value.
 ```yaml
