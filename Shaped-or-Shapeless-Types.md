@@ -70,6 +70,10 @@ Shaped: The recipe must be put exactly the way described in [**ItemCrafting**](h
 Shapeless: Items can be anywhere inside the crafting table, regardless of shape in [**ItemCrafting**](https://github.com/mehboss/CustomRecipes/wiki/Custom-Recipe#itemcrafting).<br>
 Boolean value. `true` / `false`
 
+### Cooldown*
+Defines a cooldown before crafting of this item is allowed again, in seconds.<br>
+Integer value. `123` <br>(or `'-1'` for no cooldown.)
+
 ### Item
 The material of the crafted item.<br>
 You can find all accepted materials here: https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Material.html<br>
@@ -91,13 +95,18 @@ If the crafted item can be placed or not.<br>
 Boolean value. `true` / `false`
 
 ### Ignore-Data*
-Whether the recipe should ignore items  which has enchants or other meta data.<br>
-*(If set to false, items with enchants cannot be used as ingredients.)*<br>
+Whether the recipe should ignore enchants or other meta data requirements.<br>
+*(If set to true, items with enchants cannot be used as ingredients.)*<br>
 Boolean value. `true` / `false`
 
 ### Ignore-Model-Data*
 Whether the recipe should ignore items which has CustomModelData.<br>
-*(If set to false, items with CustomModelData cannot be used as ingredients.)*<br>
+*(If set to true, items with CustomModelData cannot be used as ingredients.)*<br>
+Boolean value. `true` / `false`
+
+### Exact-Choice*
+Whether the recipe should use the [**ExactChoice API**](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/inventory/RecipeChoice.ExactChoice.html) rather than manual item checks.<br>
+Can only be used in versions `>= 1.14`<br>
 Boolean value. `true` / `false`
 
 ### Custom-Tagged*
@@ -109,8 +118,27 @@ Unique identification of the custom item.<br>
 Can be used in places such as other recipes.<br>
 String value. `'SampleText'` 
 
+### Converter
+Defines what type of recipe it should be.<br>
+``SHAPED`, `FURNACE`, `BLASTFURNACE`, `SMOKER`, `CAMPFIRE`, `STONECUTTER`, `ANVIL`, `& MORE`<br>
+String value. `'SampleText'` 
+
 ### Permission*
 If defined, this permission is required in order to craft this recipe.<br>
+String value. `'SampleText'` 
+
+### Auto-Discover-Recipe*
+Whether the recipe will show in the vanilla recipe book upon joining the server.<br>
+Can only be used in versions `>= 1.14`<br>
+*(If set to false, it will be discoverable once crafted.)*<br>
+*(If the player lacks permission, it will not show.)*<br>
+Boolean value. `true` / `false`
+
+### Book-Category*
+The category the recipe is to be shown in in the recipe book<br>
+Can only be used in versions `>= 1.14`<br>
+*(CraftingBookCategory (BUILDING, EQUIPMENT, MISC, REDSTONE))*<br>
+*(CookingBookCategory (BLOCKS, FOOD, MISC))*<br>
 String value. `'SampleText'` 
 
 ### Name (Optional)
