@@ -1,4 +1,9 @@
 ![alt](https://i.imgur.com/4AXGHmf.png)
+![alt](https://i.imgur.com/d5XST6W.png)
+![alt](https://i.imgur.com/0bp2iVP.png)
+![alt](https://i.imgur.com/qYw0iVq.png)
+![alt](https://i.imgur.com/dRYo2BO.png)
+![alt](https://i.imgur.com/6gLeRCy.png)
 ## Create any recipe to make any item you desire. Anything found in-game can be done using CR! Use your imagination to make hundreds of custom items and recipes!
 
 ### ▶ Custom Bag Crafting ([HavenBags](https://www.spigotmc.org/resources/havenbags-shulker-like-player-bound-bags-1-17-1-21-1.110420/))
