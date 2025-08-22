@@ -64,4 +64,4 @@ vanilla-recipes:
     permission: 'soup' # permission will then be crecipe.soup in order to craft this vanilla recipe. set to 'none' if not needed.
 custom-recipes:
   'THIS_CUSTOM_IDENTIFIER': # disable custom recipes from other plugins
-    permission: 'none'```
+    permission: 'none'
