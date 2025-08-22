@@ -120,7 +120,7 @@ String value. `'SampleText'`
 
 ### Converter
 Defines what type of recipe it should be.<br>
-``SHAPED`, `FURNACE`, `BLASTFURNACE`, `SMOKER`, `CAMPFIRE`, `STONECUTTER`, `ANVIL`, `& MORE`<br>
+`SHAPED` `FURNACE` `BLASTFURNACE`, `SMOKER`, `CAMPFIRE`, `STONECUTTER`, `ANVIL`, `& MORE`<br>
 String value. `'SampleText'` 
 
 ### Permission*
