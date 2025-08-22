@@ -151,6 +151,19 @@ String List value.
 Use `Enchantments: []` to not give the item any enchants.<br>
 You can find all accepted enchants here: https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/enchantments/Enchantment.html
 
+### Commands
+Commands to be performed upon crafting an item.<br>
+String List value.
+```yaml
+  Commands:
+    Give-Item: true
+    Run-Commands:
+     - 'give %crafter% diamond 1'
+```
+Use `Commands: []` to not give the item any commands.<br>
+'Give-Item' dictates whether or not the output item is still granted to the crafter. Setting this to false ONLY performs the command.<be>
+The placeholder %crafter% gets replaced with the player crafting your recipe.<br>
+
 ### ItemCrafting
 Shape of the recipe in any crafting table.<br>
 If the recipe is marked [**Shapeless**](https://github.com/mehboss/CustomRecipes/wiki/Custom-Recipe#shapeless) the position of each ingredient is ignored.<br>
