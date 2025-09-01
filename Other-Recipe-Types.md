@@ -66,3 +66,31 @@ AnvilRecipe:
   Disabled-Worlds: []
   Custom-Tags: []
 ```
+## Stonecutter Recipe Structure
+```yaml
+StoneCutter:
+  Enabled: true
+  Shapeless: false
+  Converter: STONECUTTER
+  Group: 'scutter' // define a group to show other recipe outputs
+  Item: IRON_INGOT
+  Amount: 1
+  Identifier: StoneCutterRecipe
+  Permission: crecipe.recipe.stonecutter
+  Auto-Discover-Recipe: true
+  Book-Category: MISC
+  ItemCrafting:
+  - XXX
+  - XDX
+  - XXX
+  Ingredients:
+    D:
+      Material: PAPER
+      Identifier: none
+      Amount: 1
+  Custom-Tags: []
+  Item-Flags: []
+  Attribute: []
+  Custom-Model-Data: none
+  Disabled-Worlds: []
+```
