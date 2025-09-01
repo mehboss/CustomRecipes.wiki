@@ -20,7 +20,7 @@ By overriding a recipe, you ARE removing the recipe completely from the server. 
 # item and will allow you to add your own!                             #
 # #######################################################################
 
-# Whethere or not you want the recipes below to be blacklisted
+# Whether or not you want the recipes below to be blacklisted
 blacklist-recipes: true
 
 # Whether or not to disable all vanilla recipes
