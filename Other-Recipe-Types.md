@@ -25,6 +25,7 @@ WheatSand:
   - XXX
   Ingredients:
     W:
+      Name: none
       Material: WHEAT_SEEDS
       Identifier: none
       Amount: 1
@@ -51,10 +52,12 @@ AnvilRecipe:
   - XXX
   Ingredients:
     F:
+      Name: none
       Material: EMERALD
       Identifier: none
       Amount: 1
     F:
+      Name: none
       Material: IRON_INGOT
       Identifier: none
       Amount: 1
