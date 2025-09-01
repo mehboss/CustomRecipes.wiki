@@ -65,7 +65,7 @@ override-recipes:
     - 'STONE'
   Crafting:
     - 'STICK'
-  Furnace:
+  Smelting:
     - 'GLASS'
 vanilla-recipes:
   TNT: # item ID for soup
