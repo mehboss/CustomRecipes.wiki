@@ -7,7 +7,7 @@ By blacklisting a recipe, you ARE NOT removing the recipe from the server. By bl
 ## Overriding A Recipe:
 By overriding a recipe, you ARE removing the recipe completely from the server. No one can craft this recipe anymore. The removal of the recipe from the server is done BEFORE the custom recipes are added to the server. By utilizing this feature you can change how you craft a VANILLA recipe.
 
-```# #######################################################################
+```yaml########################################################################
 # THIS CONFIG IS USED FOR DISABLING RECIPES                            #
 # YOU MAY BLACKLIST ANY VANILLA OR CUSTOM RECIPE OF YOUR CHOICE        #
 # YOU MAY MAKE IT SO THEY MUST HAVE THE REQUIRED PERMISSION TO CRAFT   #
@@ -71,4 +71,4 @@ vanilla-recipes:
     permission: none # permission will then be crecipe.soup in order to craft this vanilla recipe. set to 'none' if not needed.
 custom-recipes:
   THIS_CUSTOM_IDENTIFIER: # disable custom recipes from other plugins
-    permission: none
+    permission: none```
