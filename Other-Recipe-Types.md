@@ -6,7 +6,7 @@ Down below you can find information regarding each config entry.
 ## Supported Recipe Types
 FURNACE, BLASTFURNACE, SMOKER, CAMPFIRE, STONECUTTER, ANVIL, GRINDSTONE, BREWING
 
-## Furnace Recipe Structure
+## Cooking Recipe Structure (Furnace)
 ```yaml
 WheatSand:
   Enabled: true
@@ -33,26 +33,29 @@ WheatSand:
   Disabled-Worlds: []
   Custom-Tags: []
 ```
-## Campfire Recipe Structure
+## Anvil Recipe Structure
 ```yaml
-Campfire:
+AnvilRecipe:
   Enabled: true
   Exact-Choice: true
   Auto-Discover-Recipe: true
   Book-Category: 'MISC'
-  Item: ITEM_FRAME
+  Item: DIAMOND_SWORD
   Amount: 1
-  Identifier: CAMPFIRE
-  Converter: CAMPFIRE
-  Cooktime: 20 # In ticks - 20 ticks per second
-  Experience: 1 # In points, not levels
+  Identifier: ANVIL
+  Converter: ANVILRECIPE
+  Repair-Cost: 1 // repair costs of anvil
   ItemCrafting:
+  - FSX
   - XXX
-  - XBX
   - XXX
   Ingredients:
-    B:
-      Material: SAND
+    F:
+      Material: EMERALD
+      Identifier: none
+      Amount: 1
+    F:
+      Material: IRON_INGOT
       Identifier: none
       Amount: 1
   Item-Flags: []
