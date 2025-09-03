@@ -94,3 +94,29 @@ StoneCutter:
   Custom-Model-Data: none
   Disabled-Worlds: []
 ```
+## Grindstone Recipe Structure
+```yaml
+Grindstone:
+  Enabled: true
+  Shapeless: false
+  Converter: GRINDSTONE
+  Experience: 1.0 // in points
+  Item: CURSED_PICKAXE
+  Amount: 1
+  Identifier: CursedPickRepair
+  Permission: crecipe.recipe.cprepair
+  ItemCrafting:
+  - XXX
+  - PDX
+  - XXX
+  Ingredients:
+    P:
+      Material: DIAMOND_PICKAXE
+      Identifier: CURSED_PICKAXE
+      Amount: 1
+    D:
+      Material: DIAMOND
+      Identifier: none
+      Amount: 2
+  Disabled-Worlds: []
+```
