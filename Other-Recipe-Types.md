@@ -3,11 +3,11 @@ All recipes are located in 'plugins/CustomRecipes/recipes'.<br>
 To create your own, simply copy any of the template ones, and change their values.<br>
 Down below you can find information regarding each config entry.
 
-## Supported Recipe Types
-`FURNACE` `BLASTFURNACE` `SMOKER` `CAMPFIRE` `STONECUTTER` `ANVIL` `GRINDSTONE` `BREWING`
-
 *It does not matter what slots you place your ingredients in.*<br>
 *What matters are the amounts of ingredients per recipe type.*<br>
+
+## Supported Recipe Types
+`FURNACE` `BLASTFURNACE` `SMOKER` `CAMPFIRE` `STONECUTTER` `ANVIL` `GRINDSTONE` `BREWING`
 
 ## Cooking Recipe Structure (Furnace)
 ```yaml
