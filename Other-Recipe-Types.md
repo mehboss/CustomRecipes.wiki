@@ -48,7 +48,7 @@ AnvilRecipe:
   Amount: 1
   Identifier: ANVIL
   Converter: ANVILRECIPE
-  Repair-Cost: 1 // repair costs of anvil
+  Repair-Cost: 1 # repair costs of anvil
   ItemCrafting:
   - FSX
   - XXX
@@ -75,7 +75,7 @@ StoneCutter:
   Enabled: true
   Shapeless: false
   Converter: STONECUTTER
-  Group: 'scutter' // define a group to show other recipe outputs
+  Group: 'scutter' # define a group to show other recipe outputs
   Item: IRON_INGOT
   Amount: 1
   Identifier: StoneCutterRecipe
@@ -103,7 +103,7 @@ Grindstone:
   Enabled: true
   Shapeless: false
   Converter: GRINDSTONE
-  Experience: 1.0 // in points
+  Experience: 1.0 # in points
   Item: CURSED_PICKAXE
   Amount: 1
   Identifier: CursedPickRepair
