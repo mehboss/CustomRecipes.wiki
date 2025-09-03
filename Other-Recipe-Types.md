@@ -4,7 +4,7 @@ To create your own, simply copy any of the template ones, and change their value
 Down below you can find information regarding each config entry.
 
 ## Supported Recipe Types
-FURNACE, BLASTFURNACE, SMOKER, CAMPFIRE, STONECUTTER, ANVIL, GRINDSTONE, BREWING
+`FURNACE` `BLASTFURNACE` `SMOKER` `CAMPFIRE` `STONECUTTER` `ANVIL` `GRINDSTONE` `BREWING`
 
 *It does not matter what slots you place your ingredients in.*<br>
 *What matters are the amounts of ingredients per recipe type.*<br>
