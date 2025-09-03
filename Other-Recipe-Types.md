@@ -3,7 +3,7 @@ All recipes are located in 'plugins/CustomRecipes/recipes'.<br>
 To create your own, simply copy any of the template ones, and change their values.<br>
 Down below you can find information regarding each config entry.
 
-*It does not matter what slots you place your ingredient abbreviations in.*<br>
+*It does not matter what slots you place your ingredient abbreviation(s) in.*<br>
 *What matters are the amounts of ingredients per recipe type.*<br>
 
 ## Supported Recipe Types
