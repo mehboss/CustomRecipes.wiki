@@ -46,8 +46,8 @@ AnvilRecipe:
   Book-Category: 'MISC'
   Item: DIAMOND_SWORD
   Amount: 1
-  Identifier: ANVIL
-  Converter: ANVILRECIPE
+  Identifier: ANVILRECIPE
+  Converter: ANVIL
   Repair-Cost: 1 # repair costs of anvil
   ItemCrafting:
   - FSX
