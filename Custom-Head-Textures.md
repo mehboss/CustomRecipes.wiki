@@ -4,7 +4,7 @@ This guide explains how to use **custom player head textures** in your plugin co
 
 ---
 
-## 📌 Step 1: Get the Base64 Texture
+## Step 1: Get the Base64 Texture
 1. Go to [Minecraft-Heads.com](https://minecraft-heads.com/).
 2. Find a head you like (example: a barrel, chest, or custom object).
 3. Click on the head and scroll down until you see the **Value (Base64)** section.
@@ -17,7 +17,7 @@ eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3Rl
 
 ---
 
-## 📌 Step 2: Insert It Into the Config
+## Step 2: Insert It Into the Config
 Inside your configuration file, you can define the **Item** section like this:
 
 ```yaml
@@ -30,7 +30,7 @@ static_barrel:
   Amount: 1
 ```
 
-### 🔎 Explanation:
+### Explanation:
 - `PLAYER_HEAD:` → Tells the system you are using a custom player head.
 - The long **Base64 string** after `PLAYER_HEAD:` is the texture data from Minecraft-Heads.
 
