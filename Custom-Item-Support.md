@@ -68,7 +68,7 @@ You may use them within the recipe result or ingredients identifier section.
 ```yaml
 itemsadder:Custom_Item
 executableitems:Custom_Item
-mythicmobs:Custom_Item
+mythicmobs:Custom_Item:type
 nexo:Custom_Item
 oraxen:Custom_Item
 ```
