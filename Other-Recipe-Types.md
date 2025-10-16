@@ -1,3 +1,4 @@
+> For `SHAPED` or `SHAPELESS` keep `Converter` set to `none` and utilize the `Shapeless` option.
 # Creating Other Recipe Types
 All recipes are located in 'plugins/CustomRecipes/recipes'.<br>
 To create your own, simply copy any of the template ones, and change their values.<br>
