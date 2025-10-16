@@ -8,7 +8,7 @@
 - [[Common Issues|Common Issues]]
 
 ## 🍳 Recipe Types
-- [[Shaped or Shapeless Types|Shaped or Shapeless Types]]
+- [[Configuration Options|Shaped or Shapeless Types]]
 - [[Other Recipe Types|Other Recipe Types]]
 - [[Overriding Vanilla Recipes|Overriding Vanilla Recipes]]
 
