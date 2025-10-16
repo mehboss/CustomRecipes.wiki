@@ -178,7 +178,8 @@ ItemsLeftover:
   - cursed_sword
 ```
 
-Both a **bucket** and a **glass bottle** will remain, along with the itemsadder item **custom_item** and the custom recipe **cursed_sword**.
+Both a **bucket** and a **glass bottle** will remain
+Along with the itemsadder item **custom_item** and the custom recipe **cursed_sword**.
 
 ---
 
