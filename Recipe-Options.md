@@ -1,4 +1,3 @@
-# NOTE: 
 > This is NOT implemented publically yet and is currently included in beta v2.0.4.6 and beyond.
 
 # Recipe Conditions
