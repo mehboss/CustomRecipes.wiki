@@ -1,4 +1,4 @@
-# Recipe Conditions Configuration Guide
+# Recipe Conditions
 
 This guide explains how to configure **conditions** for recipes in your plugin.  
 Conditions allow you to restrict when and where a recipe can be crafted.
