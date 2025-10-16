@@ -25,3 +25,5 @@
 ### 🔎 Tips
 - Use the search box above to quickly jump to a page.
 - New here? Start with **Home** → **Recipe Options** → **Shaped or Shapeless Types**.
+
+
