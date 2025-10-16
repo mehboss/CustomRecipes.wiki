@@ -5,11 +5,10 @@
 - [[Recipe Options|Recipe Options]]
 - [[Common Issues|Common Issues]]
 
-## 🍳 Recipe Types
+## 🍳 Recipes
 - [[Shaped or Shapeless Types|Shaped or Shapeless Types]]
 - [[Other Recipe Types|Other Recipe Types]]
 - [[Overriding Vanilla Recipes|Overriding Vanilla Recipes]]
-- [[Custom Head Textures|Custom Head Textures]]
 
 ## 🔌 Integrations
 - [[Custom Item Support|Custom Item Support]]
@@ -19,6 +18,7 @@
 - [[Recipe Conditions Guide|Recipe Conditions Guide]]
 - [[Recipe Leftover Items Guide|Recipe Leftover Items Guide]]
 - [[NBT Data|NBT Data]]
+- [[Custom Head Textures|Custom Head Textures]]
 - [[API Usage (For Developers)|API Usage (For Developers)]]
 
 ---
