@@ -174,9 +174,11 @@ When the recipe is crafted, an **emerald** will remain in the crafting grid.
 ItemsLeftover:
   - BUCKET
   - GLASS_BOTTLE
+  - itemsadder:custom_item
+  - cursed_sword
 ```
 
-Both a **bucket** and a **glass bottle** will remain.
+Both a **bucket** and a **glass bottle** will remain, along with the itemsadder item **custom_item** and the custom recipe **cursed_sword**.
 
 ---
 
@@ -185,24 +187,5 @@ Both a **bucket** and a **glass bottle** will remain.
 ```yaml
 ItemsLeftover: []
 ```
-
----
-
-## Full Recipe Example
-
-```yaml
-result: DIAMOND_SWORD
-ingredients:
-  - STICK
-  - DIAMOND
-ItemsLeftover:
-  - EMERALD
-conditions:
-  world: ["world"]
-  time: ["13000-23000"]
-```
-
-This recipe makes a diamond sword, requires stick + diamond,  
-leaves an emerald in the grid, and only works in `world` during sunset/night.
 
 ---
