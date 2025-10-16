@@ -137,3 +137,72 @@ This means:
 - OR it’s thundering in `world_nether`.
 
 ---
+# Recipe Leftover Items Guide
+
+This guide explains how to configure **ItemsLeftover** for recipes.  
+Leftover items are what remain in the crafting grid after a recipe is crafted.
+
+---
+
+## ItemsLeftover
+
+Use the `ItemsLeftover` section to define which items should remain after crafting.  
+This is useful for cases like buckets, bottles, or custom ingredients that shouldn’t disappear.
+
+### Key Points:
+- Can be a **Minecraft material name** (e.g., `BUCKET`, `GLASS_BOTTLE`, `EMERALD`).  
+- Can be a **custom ingredient identifier** (if you define your own system).  
+- Use `[]` if no leftovers are needed.  
+- Supports multiple items.
+
+---
+
+## Example: With One Leftover Item
+
+```yaml
+ItemsLeftover:
+  - EMERALD
+```
+
+When the recipe is crafted, an **emerald** will remain in the crafting grid.
+
+---
+
+## Example: With Multiple Leftover Items
+
+```yaml
+ItemsLeftover:
+  - BUCKET
+  - GLASS_BOTTLE
+```
+
+Both a **bucket** and a **glass bottle** will remain.
+
+---
+
+## Example: No Leftovers
+
+```yaml
+ItemsLeftover: []
+```
+
+---
+
+## Full Recipe Example
+
+```yaml
+result: DIAMOND_SWORD
+ingredients:
+  - STICK
+  - DIAMOND
+ItemsLeftover:
+  - EMERALD
+conditions:
+  world: ["world"]
+  time: ["13000-23000"]
+```
+
+This recipe makes a diamond sword, requires stick + diamond,  
+leaves an emerald in the grid, and only works in `world` during sunset/night.
+
+---
