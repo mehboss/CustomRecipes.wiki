@@ -92,7 +92,7 @@ Minecraft has 8 phases, from 0–7:
 
 Example:
 ```yaml
-moon_phase: ["full_moon", "new_moon"]
+moon_phase: [0, 4]
 ```
 
 ---
