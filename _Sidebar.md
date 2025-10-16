@@ -7,7 +7,7 @@
   - [[ItemsLeftover|Recipe Options#itemsleftover]]
 - [[Common Issues|Common Issues]]
 
-## 🍳 Recipe Types
+## 🍳 Recipes
 - [[Configuration|Shaped or Shapeless Types]]
 - [[Other Recipe Types|Other Recipe Types]]
 - [[Overriding Vanilla Recipes|Overriding Vanilla Recipes]]
