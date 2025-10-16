@@ -137,7 +137,7 @@ This means:
 - OR it’s thundering in `world_nether`.
 
 ---
-# Recipe Leftover Items Guide
+# Recipe Leftover Items
 
 This guide explains how to configure **ItemsLeftover** for recipes.  
 Leftover items are what remain in the crafting grid after a recipe is crafted.
