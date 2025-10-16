@@ -2,9 +2,7 @@
 
 ## 🚀 Getting Started
 - [[Home|Home]]
-- [[Recipe Options|Recipe Options]]
-  - [[Conditions|Recipe Options#conditions]]
-  - [[ItemsLeftover|Recipe Options#itemsleftover]]
+- [[Configuration|Shaped or Shapeless Types]]
 - [[Common Issues|Common Issues]]
 
 ## 🍳 Recipes
@@ -17,6 +15,9 @@
 - [[HavenBags Recipes|HavenBags Recipes]]
 
 ## 🧠 Advanced
+- [[Recipe Options|Recipe Options]]
+  - [[Conditions|Recipe Options#conditions]]
+  - [[ItemsLeftover|Recipe Options#itemsleftover]]
 - [[Custom Head Textures|Custom Head Textures]]
 - [[NBT Data|NBT Data]]
 
