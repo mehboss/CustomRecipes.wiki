@@ -1,4 +1,4 @@
-Please note that this feature is not implemented publically yet and is currently included beyond beta v2.0.4.6
+# Please note that this feature is not implemented publically yet and is currently included in beta v2.0.4.6 and beyond
 # Recipe Conditions
 
 This guide explains how to configure **conditions** for recipes in your plugin.  
