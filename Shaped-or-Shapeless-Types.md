@@ -143,7 +143,7 @@ Can only be used in versions `>= 1.14`<br>
 *(CookingBookCategory (BLOCKS, FOOD, MISC))*<br>
 String value. `'SampleText'` 
 
-### Name (Optional)
+### Name*
 Name of the item crafted.<br>
 String value. `'SampleText'` 
 
