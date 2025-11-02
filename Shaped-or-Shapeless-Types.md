@@ -243,11 +243,11 @@ Whether the recipe should ignore items which have displaynames.<br>
 *(If set to true, displayname requirements will be ignored.)*<br>
 Boolean value. `true` / `false`
 
-### Use-Conditions
+### Use-Conditions*
 Whether or not the conditions should be used.<br>
 Boolean value. `true` / `false`
 
-### Conditons_All (Conditions_Any)
+### Conditons_All (Conditions_Any)*
 Check the corresponding wiki page for more details.
 
 ### Item-Flags*
