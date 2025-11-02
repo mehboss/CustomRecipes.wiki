@@ -108,7 +108,7 @@ Boolean value. `true` / `false`
 
 ### Ignore-Data*
 Whether the recipe should ignore enchants or other meta data requirements.<br>
-*(If set to true, vanilla items will be craftable unless the ingredient has a defined identifier.)*<br>
+*(If set to true, only material types must match as a requirement. Any other item meta is not checked.)*<br>
 Boolean value. `true` / `false`
 
 ### Ignore-Model-Data*
