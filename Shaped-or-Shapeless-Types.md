@@ -13,8 +13,6 @@ CursedSword:
   Item-Damage: 'none'
   Amount: 1
   Placeable: true
-  Ignore-Data: false
-  Ignore-Model-Data: false
   Exact-Choice: false
   Custom-Tagged: true
   Identifier: 'CURSED_SWORD'
@@ -41,13 +39,24 @@ CursedSword:
     D:
       Material: DIAMOND
       Identifier: none
-      Amount: 1
       Name: 'Diamond Shrine'
+      Custom-Model-Data: none
+      Lore: []
+      Amount: 1
     B:
       Material: OAK_PLANKS
       Identifier: none
-      Amount: 1
       Name: 'Wooden Board'
+      Custom-Model-Data: none
+      Lore: []
+      Amount: 1
+  ItemsLeftover: []
+  Flags:
+    Ignore-Data: false
+    Ignore-Custom-Model-Data: false
+    Ignore-Name: false
+  Use-Conditions: false
+  Conditions_All: []
   Custom-Tags: []
   Item-Flags: []
   Attribute: []
@@ -99,12 +108,17 @@ Boolean value. `true` / `false`
 
 ### Ignore-Data*
 Whether the recipe should ignore enchants or other meta data requirements.<br>
-*(If set to true, items with enchants cannot be used as ingredients.)*<br>
+*(If set to true, vanilla items will be craftable unless the ingredient has a defined identifier.)*<br>
 Boolean value. `true` / `false`
 
 ### Ignore-Model-Data*
 Whether the recipe should ignore items which has CustomModelData.<br>
-*(If set to true, items with CustomModelData cannot be used as ingredients.)*<br>
+*(If set to true, CustomModelData requirements will be ignored.)*<br>
+Boolean value. `true` / `false`
+
+### Ignore-Name*
+Whether the recipe should ignore items which have displaynames.<br>
+*(If set to true, displayname requirements will be ignored.)*<br>
 Boolean value. `true` / `false`
 
 ### Exact-Choice*
