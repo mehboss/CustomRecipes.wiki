@@ -59,6 +59,18 @@ Custom-Tags:
 ```
 This configuration results in an enchanted book with both sharpess 5 and efficiency 4.
 
+## Example: Create invisible item frames
+```yaml
+Custom-Tags:
+  - path:
+    - EntityTag
+    value:
+      Invisible: true
+      Glowing: true
+      Fixed: true
+```
+This configuration results in an item frame that is invisible, glowing, and that cannot be rotated.
+
 # Key Notes
 
 NBT Paths: The path field defines the specific NBT path for the property being set. Each segment of the path should be listed as an array item.
