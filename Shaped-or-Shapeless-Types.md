@@ -106,21 +106,6 @@ If the crafted item can be placed or not.<br>
 *This is used for custom items using blocks as their material.*<br>
 Boolean value. `true` / `false`
 
-### Ignore-Data*
-Whether the recipe should ignore enchants or other meta data requirements.<br>
-*(If set to true, only material types must match as a requirement. Any other item meta is not checked.)*<br>
-Boolean value. `true` / `false`
-
-### Ignore-Model-Data*
-Whether the recipe should ignore items which has CustomModelData.<br>
-*(If set to true, CustomModelData requirements will be ignored.)*<br>
-Boolean value. `true` / `false`
-
-### Ignore-Name*
-Whether the recipe should ignore items which have displaynames.<br>
-*(If set to true, displayname requirements will be ignored.)*<br>
-Boolean value. `true` / `false`
-
 ### Exact-Choice*
 Whether the recipe should use the [**ExactChoice API**](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/inventory/RecipeChoice.ExactChoice.html) rather than manual item checks.<br>
 Can only be used in versions `>= 1.14`<br>
@@ -236,6 +221,34 @@ P: #Ingredient Identification
  Amount: 1
  Name: 'Wooden Board' #Ingredient must have this custom name. (Can be left empty to ignore)
 ```
+### ItemsLeftover*
+Item that will be leftover in the workbench. See wiki page for more details.<br>
+String List value.
+```yaml
+- 'EMERALD'
+- 'itemsadder:custom_item'
+```
+### Ignore-Data*
+Whether the recipe should ignore enchants or other meta data requirements.<br>
+*(If set to true, only material types must match as a requirement. Any other item meta is not checked.)*<br>
+Boolean value. `true` / `false`
+
+### Ignore-Model-Data*
+Whether the recipe should ignore items which has CustomModelData.<br>
+*(If set to true, CustomModelData requirements will be ignored.)*<br>
+Boolean value. `true` / `false`
+
+### Ignore-Name*
+Whether the recipe should ignore items which have displaynames.<br>
+*(If set to true, displayname requirements will be ignored.)*<br>
+Boolean value. `true` / `false`
+
+### Use-Conditions
+Whether or not the conditions should be used.<br>
+Boolean value. `true` / `false`
+
+### Conditons_All (Conditions_Any)
+Check the corresponding wiki page for more details.
 
 ### Item-Flags*
 Item flags the item will have.<br>
