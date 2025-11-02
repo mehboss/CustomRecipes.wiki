@@ -64,7 +64,7 @@ CursedSword:
   Disabled-Worlds: []
 ```
 
-> ## Config Values
+## Config Values
 > *Config values marked with \* are optional,*<br>
 > *and are not required to be present in the file.*
 
