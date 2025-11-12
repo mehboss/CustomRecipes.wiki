@@ -13,6 +13,7 @@ Below is an example configuration for a custom item called **Cursed Axe**, along
 ## Required: 
 * You have to disable the 'Crafting' section in the ItemsAdder configuration if using their custom items.
 * If you use MythicMobs, and your item has custom model data, make sure you set PreventCrafting to false in your [MM configuration](https://git.mythiccraft.io/mythiccraft/mythiccrucible/-/wikis/Options)
+* If you use MMOItems, make sure you define the item type. See example at the bottom of the page. I.E 'CONSUMABLE'
 
 ## Example Configuration: Cursed Sword
 
@@ -70,6 +71,7 @@ executableitems:Custom_Item
 mythicmobs:Custom_Item:type
 nexo:Custom_Item
 oraxen:Custom_Item
+mmoitems:id:type
 ```
 Replace Custom_Item with the custom item's name.
 
