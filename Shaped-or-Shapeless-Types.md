@@ -268,7 +268,7 @@ String List value.
 - 'GENERIC_ARMOR:3'
 ```
 Use `Attribute: []` to not give the item any attributes.<br>
-You can find all accepted flags here: https://hub.spigotmc.org/javadocs/spigot/org/bukkit/attribute/Attribute.html
+You can find all accepted attributes here: https://hub.spigotmc.org/javadocs/spigot/org/bukkit/attribute/Attribute.html
 
 ### Custom-Model-Data*
 Defined CustomModelData value of the crafted item.<br>
