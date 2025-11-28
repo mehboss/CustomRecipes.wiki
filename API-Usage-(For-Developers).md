@@ -1,4 +1,5 @@
 > Maven integration coming soon.
+> View the full java documentation here https://mehboss.github.io/CustomRecipes/
 # RecipeUtil API Usage Guide
 
 This guide will help you understand how to use the `RecipeUtil` class for creating and managing custom recipes in your plugin. The `RecipeUtil` class allows for easy addition, removal, and retrieval of recipes, along with handling their ingredients and crafting results.
