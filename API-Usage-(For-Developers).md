@@ -1,4 +1,5 @@
 > Maven integration coming soon.
+
 > View the full java documentation here https://mehboss.github.io/CustomRecipes/
 # RecipeUtil API Usage Guide
 
