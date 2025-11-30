@@ -40,7 +40,7 @@ public class OtherPlugin {
             RecipeUtil recipeUtil = plugin.getRecipeUtil();
 
             // Create a new recipe and add it
-            Recipe newRecipe = new Recipe("my_custom_recipe");
+            CraftingRecipeData newRecipe = new CraftingRecipeData("my_custom_recipe");
             newRecipe.setResult(new ItemStack(Material.DIAMOND));
             recipeUtil.addRecipe(newRecipe);
 
@@ -57,11 +57,11 @@ public class OtherPlugin {
 To define a recipe, create an instance of the Recipe class and set its properties, including ingredients, the result item, recipe type, furnace experience, and cook time.
 
 ```java
-Recipe recipe = new Recipe("custom_crafting");
+CraftingRecipeData recipe = new CraftingRecipeData("custom_crafting");
 recipe.setRow(1, "XIX");
 recipe.setRow(2, "IGI");
 recipe.setRow(3, "XIX");
-recipe.setType(Recipe.RecipeType.SHAPED); // Set the recipe type
+recipe.setType(RecipeType.SHAPED); // Set the recipe type
 
 // Define the result item
 ItemStack resultItem = new ItemStack(Material.DIAMOND);
@@ -80,6 +80,8 @@ recipe.addIngredient(goldIngredient);
 recipe.addIngredient(ironIngredient);
 
 // Set the cook time and furnace experience for furnace recipes
+CookingRecipeData recipe = new CookingRecipeData(Furnace_Recipe);
+recipe.setType(RecipeType.FURNACE);
 recipe.setCookTime(200); // Set the cook time (in ticks)
 recipe.setExperience(1.0f); // Set the furnace experience
 
@@ -317,4 +319,12 @@ void setIdentifier(String identifier)
 void setSlot(int slot)
 void setAmount(int amount)
 void setEmpty(boolean isEmpty)
+```
+
+### 4. Recipe Sub-Types
+```
+CraftingRecipeData
+CookingRecipeData
+BrewingRecipeData
+WorkstationRecipeData
 ```
