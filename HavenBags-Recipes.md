@@ -16,7 +16,7 @@ RecipeName:
   Item: PLAYER_HEAD
   Bag-Texture: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNGNiM2FjZGMxMWNhNzQ3YmY3MTBlNTlmNGM4ZTliM2Q5NDlmZGQzNjRjNjg2OTgzMWNhODc4ZjA3NjNkMTc4NyJ9fX0='
   Custom-Model-Data: 0
-  Bag-Size: 3
+  Bag-Size: 27
   Can-Bind: true
   ItemCrafting:
    - 'LLL'
@@ -86,8 +86,8 @@ Number value. `1234567`
 ### Bag-Size
 The size of the crafted bag.<br>
 Used to specify how many rows of slots the bag should contain.<br>
-*(if set to 3, the bag would have 27 slots. Cannot be higher or lower than 1-6)*<br>
-Number value. `3` 
+*(Multiples of 9 - 9, 18, 27, 36, 54)*<br>
+Number value. `9` 
 
 ### Can-Bind
 Whether the crafted bag can bind.<br>
@@ -141,3 +141,5 @@ Or alternatively, you can set the ingredient identifier to `havenbags:size:mater
 
 <img width="1436" height="497" alt="image" src="https://github.com/user-attachments/assets/ea91e4d8-72a2-4a5e-876e-0246f27d3cb9" />
 <img width="1449" height="646" alt="image" src="https://github.com/user-attachments/assets/132b77c8-7f0b-454a-9a6a-72ed9163aeed" />
+
+This creates a size 18 bag, which is crafted by using a size 9 bag.
