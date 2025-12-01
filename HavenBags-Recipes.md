@@ -132,3 +132,12 @@ Disabled-Worlds:
  - Worldname_nether
  - Worldname_the_end
 ```
+
+## Creating Bag Size Requirements
+1. Define the item in the `Items` folder
+2. Use that item in your recipe by setting the ingredient identifier
+
+Or alternatively, you can set the ingredient identifier to `havenbags:size:material:customModelData:canBind:texture`
+
+<img width="1436" height="497" alt="image" src="https://github.com/user-attachments/assets/ea91e4d8-72a2-4a5e-876e-0246f27d3cb9" />
+<img width="1449" height="646" alt="image" src="https://github.com/user-attachments/assets/132b77c8-7f0b-454a-9a6a-72ed9163aeed" />
