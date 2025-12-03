@@ -129,8 +129,17 @@ Brewing:
   FuelCharge: 5
   Result:
     Item: POTION
+    Name: Potion of Strength
+    Color: ORANGE
+    Effects:
+    - Type: STRENGTH
+      Duration: 90
+      Amplifier: 2
+    - Type: SPEED
+      Duration: 45
+      Amplifier: 1
+    UseVanillaType: false
     Amount: 1
-    Name: none
     Lore: []
     Effects: []
     Enchantments: []
