@@ -17,12 +17,13 @@ WheatSand:
   Exact-Choice: true
   Auto-Discover-Recipe: true
   Book-Category: 'MISC'
-  Item: SAND
-  Amount: 1
   Identifier: WHEATSAND
   Converter: FURNACE
   Cooktime: 20 # In ticks - 20 ticks per second
   Experience: 1 # In points, not levels
+  Result:
+    Item: SAND
+    Amount: 1
   ItemCrafting:
   - WXX
   - XXX
@@ -33,10 +34,7 @@ WheatSand:
       Material: WHEAT_SEEDS
       Identifier: none
       Amount: 1
-  Item-Flags: []
-  Attribute: []
   Disabled-Worlds: []
-  Custom-Tags: []
 ```
 ## Anvil Recipe Structure
 ```yaml
@@ -45,11 +43,12 @@ AnvilRecipe:
   Exact-Choice: true
   Auto-Discover-Recipe: true
   Book-Category: 'MISC'
-  Item: DIAMOND_SWORD
-  Amount: 1
   Identifier: ANVILRECIPE
   Converter: ANVIL
   Repair-Cost: 1 # repair costs of anvil
+  Result:
+    Item: DIAMOND_SWORD
+    Amount: 1
   ItemCrafting:
   - FSX
   - XXX
@@ -65,24 +64,21 @@ AnvilRecipe:
       Material: IRON_INGOT
       Identifier: none
       Amount: 1
-  Item-Flags: []
-  Attribute: []
   Disabled-Worlds: []
-  Custom-Tags: []
 ```
 ## Stonecutter Recipe Structure
 ```yaml
 StoneCutter:
   Enabled: true
-  Shapeless: false
   Converter: STONECUTTER
   Group: 'scutter' # define a group to show other recipe outputs
-  Item: IRON_INGOT
-  Amount: 1
   Identifier: StoneCutterRecipe
   Permission: crecipe.recipe.stonecutter
   Auto-Discover-Recipe: true
   Book-Category: MISC
+  Result:
+    Item: IRON_INGOT
+    Amount: 1
   ItemCrafting:
   - XXX
   - XDX
@@ -92,10 +88,6 @@ StoneCutter:
       Material: PAPER
       Identifier: none
       Amount: 1
-  Custom-Tags: []
-  Item-Flags: []
-  Attribute: []
-  Custom-Model-Data: none
   Disabled-Worlds: []
 ```
 ## Grindstone Recipe Structure
@@ -103,12 +95,13 @@ StoneCutter:
 Grindstone:
   Enabled: true
   Shapeless: false
-  Converter: GRINDSTONE
-  Experience: 1.0 # in points
-  Item: CURSED_PICKAXE
-  Amount: 1
   Identifier: CursedPickRepair
+  Converter: GRINDSTONE
   Permission: crecipe.recipe.cprepair
+  Experience: 1.0 # in points
+  Result:
+    Item: CURSED_PICKAXE
+    Amount: 1
   ItemCrafting:
   - XXX
   - PDX
@@ -123,4 +116,42 @@ Grindstone:
       Identifier: none
       Amount: 2
   Disabled-Worlds: []
+```
+## Brewing Recipe Structure
+```yaml
+Brewing:
+  Enabled: true
+  Exact-Choice: true
+  Identifier: BREWING_TEST
+  Converter: BREWING
+  Permission: crecipe.recipe.brewingtest
+  FuelSet: 20
+  FuelCharge: 5
+  Result:
+    Item: POTION
+    Amount: 1
+    Name: none
+    Lore: []
+    Effects: []
+    Enchantments: []
+  Requires-Items: false
+  Required-Item: []
+  ItemCrafting:
+  - ABX
+  - XXX
+  - XXX
+  Ingredients:
+  // first slot sets the fuel
+    A:
+      Material: EMERALD
+      Name: none
+      Custom-Model-Data: none
+      Amount: 1
+  // second slot sets the ingredient
+    B:
+      Material: COAL
+      Identifier: none
+      Name: none
+      Custom-Model-Data: none
+      Amount: 1
 ```
